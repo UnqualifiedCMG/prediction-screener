@@ -1,0 +1,175 @@
+{
+ "nfl": {
+  "rows": [],
+  "unmatched": [],
+  "odds_cached": false,
+  "n_games": 0
+ },
+ "nba": {
+  "rows": [
+   {
+    "league": "NBA",
+    "away": "NO",
+    "home": "SAC",
+    "date": "2026-12-01 03:00",
+    "date_iso": "2026-12-01T03:00Z",
+    "slug": "nba-no-sac-20261201",
+    "venue": "Golden 1 Center",
+    "status": "11/30 - 10:00 PM EST",
+    "context": "NO 6-15 @ SAC 2-17 \u00b7 8 Q/D/Out inj: Bennedict Mathurin (G, Out); Herbert Jones (F, Out)",
+    "injuries": [
+     "Bennedict Mathurin (G, Out)",
+     "Herbert Jones (F, Out)",
+     "Yves Missi (C, Out)",
+     "Maxime Raynaud (C, Out)",
+     "Zach LaVine (G, Out)",
+     "Ben Simmons (G, Out)"
+    ],
+    "n_inj": 8,
+    "poly_home": 0.465,
+    "poly_url": "https://polymarket.us/sports/nba/nba-nop-sac-2026-11-30",
+    "poly_volume": 518135.10435,
+    "kalshi_home": null,
+    "books_home": 0.4668,
+    "n_books": 8,
+    "books": {
+     "DraftKings": {
+      "ml_home": 105,
+      "ml_away": -125,
+      "spread_home": 1.5,
+      "total": 231.5
+     },
+     "BetOnline.ag": {
+      "ml_home": 108,
+      "ml_away": -128,
+      "spread_home": 2.0,
+      "total": 231.0
+     },
+     "LowVig.ag": {
+      "ml_home": 110,
+      "ml_away": -126,
+      "spread_home": 2.0,
+      "total": 231.0
+     },
+     "BetMGM": {
+      "spread_home": 1.5,
+      "total": 231.5
+     },
+     "BetRivers": {
+      "ml_home": 100,
+      "ml_away": -120,
+      "spread_home": 1.5,
+      "total": 231.5
+     },
+     "FanDuel": {
+      "ml_home": 106,
+      "ml_away": -124,
+      "spread_home": 1.5,
+      "total": 230.5
+     },
+     "Bovada": {
+      "ml_home": 105,
+      "ml_away": -125,
+      "spread_home": 2.0,
+      "total": 231.5
+     },
+     "MyBookie.ag": {
+      "ml_home": 107,
+      "ml_away": -126,
+      "spread_home": 2.0,
+      "total": 231.0
+     },
+     "BetUS": {
+      "ml_home": 105,
+      "ml_away": -125,
+      "spread_home": 2.0,
+      "total": 231.5
+     }
+    },
+    "spread_home": 1.8,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 231.2,
+    "divs": {
+     "poly": -0.0018
+    },
+    "max_div": 0.0018,
+    "flagged": false
+   }
+  ],
+  "unmatched": [],
+  "odds_cached": false,
+  "n_games": 1
+ },
+ "mlb": {
+  "rows": [],
+  "unmatched": [
+   {
+    "game": "CLE @ CIN",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "TOR @ PIT",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "PHI @ DET",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "ATL @ BAL",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "NYY @ TOR",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "MIA @ NYM",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "STL @ MIA",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "TEX @ KC",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "CHC @ ATH",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "ARI @ SF",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "CHW @ LAD",
+    "reason": "team not in table"
+   },
+   {
+    "game": "COL @ ARI",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "SD @ SEA",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "LAA @ MIL",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "WSH @ HOU",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "TB @ MIN",
+    "reason": "no market data from any source"
+   }
+  ],
+  "odds_cached": false,
+  "n_games": 16
+ }
+}
