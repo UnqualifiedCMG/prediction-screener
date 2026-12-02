@@ -1,0 +1,1283 @@
+{
+ "nfl": {
+  "rows": [
+   {
+    "league": "NFL",
+    "away": "KC",
+    "home": "LAR",
+    "date": "2026-12-04 01:15",
+    "date_iso": "2026-12-04T01:15Z",
+    "slug": "nfl-kc-lar-20261204",
+    "venue": "SoFi Stadium",
+    "status": "12/3 - 8:15 PM EST",
+    "context": "KC 8-3 @ LAR 7-4 \u00b7 11 Q/D/Out inj: Coleman Shelton (C, Out)",
+    "injuries": [
+     "Coleman Shelton (C, Out)"
+    ],
+    "n_inj": 11,
+    "poly_home": 0.445,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-kc-la-2026-12-03",
+    "poly_volume": 124276.997837,
+    "kalshi_home": null,
+    "books_home": 0.4468,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": 110,
+      "ml_away": -130,
+      "spread_home": 2.5,
+      "total": 42.5
+     },
+     "BetUS": {
+      "ml_home": 115,
+      "ml_away": -135,
+      "spread_home": 2.0,
+      "total": 43.0
+     },
+     "FanDuel": {
+      "ml_home": 112,
+      "ml_away": -132,
+      "spread_home": 2.5,
+      "total": 42.5
+     },
+     "BetOnline.ag": {
+      "ml_home": 121,
+      "ml_away": -141,
+      "spread_home": 2.5,
+      "total": 43.0
+     },
+     "LowVig.ag": {
+      "ml_home": 121,
+      "ml_away": -141,
+      "spread_home": 2.5,
+      "total": 43.0
+     },
+     "BetRivers": {
+      "ml_home": 115,
+      "ml_away": -141,
+      "spread_home": 2.5,
+      "total": 43.0
+     },
+     "MyBookie.ag": {
+      "ml_home": 111,
+      "ml_away": -136,
+      "spread_home": 2.5,
+      "total": 43.0
+     },
+     "Bovada": {
+      "ml_home": 117,
+      "ml_away": -137,
+      "spread_home": 2.5,
+      "total": 43.0
+     },
+     "BetMGM": {
+      "ml_home": 110,
+      "ml_away": -135,
+      "spread_home": 2.0,
+      "total": 42.5
+     }
+    },
+    "spread_home": 2.4,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 42.8,
+    "divs": {
+     "poly": -0.0018
+    },
+    "max_div": 0.0018,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "DET",
+    "home": "ATL",
+    "date": "2026-12-06 18:00",
+    "date_iso": "2026-12-06T18:00Z",
+    "slug": "nfl-det-atl-20261206",
+    "venue": "Mercedes-Benz Stadium",
+    "status": "12/6 - 1:00 PM EST",
+    "context": "DET 8-3 @ ATL 3-8 \u00b7 10 Q/D/Out inj: ",
+    "injuries": [],
+    "n_inj": 10,
+    "poly_home": 0.305,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-det-atl-2026-12-06",
+    "poly_volume": 30134.948401999998,
+    "kalshi_home": null,
+    "books_home": 0.31,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": 213,
+      "ml_away": -259,
+      "spread_home": 5.5,
+      "total": 54.5
+     },
+     "FanDuel": {
+      "ml_home": 215,
+      "ml_away": -260,
+      "spread_home": 5.5,
+      "total": 54.5
+     },
+     "LowVig.ag": {
+      "ml_home": 207,
+      "ml_away": -250,
+      "spread_home": 5.5,
+      "total": 55.0
+     },
+     "BetOnline.ag": {
+      "ml_home": 207,
+      "ml_away": -250,
+      "spread_home": 5.5,
+      "total": 55.0
+     },
+     "BetUS": {
+      "ml_home": 210,
+      "ml_away": -250,
+      "spread_home": 5.5,
+      "total": 55.0
+     },
+     "BetRivers": {
+      "ml_home": 215,
+      "ml_away": -278,
+      "spread_home": 5.5,
+      "total": 53.5
+     },
+     "MyBookie.ag": {
+      "ml_home": 200,
+      "ml_away": -255,
+      "spread_home": 5.5,
+      "total": 54.5
+     },
+     "BetMGM": {
+      "ml_home": 210,
+      "ml_away": -275,
+      "spread_home": 5.5,
+      "total": 54.5
+     },
+     "Bovada": {
+      "ml_home": 205,
+      "ml_away": -245,
+      "spread_home": 5.5,
+      "total": 54.5
+     }
+    },
+    "spread_home": 5.5,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 54.6,
+    "divs": {
+     "poly": -0.005
+    },
+    "max_div": 0.005,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "JAX",
+    "home": "CHI",
+    "date": "2026-12-06 18:00",
+    "date_iso": "2026-12-06T18:00Z",
+    "slug": "nfl-jax-chi-20261206",
+    "venue": "Soldier Field",
+    "status": "12/6 - 1:00 PM EST",
+    "context": "JAX 8-3 @ CHI 9-2 \u00b7 12 Q/D/Out inj: Jarrian Jones (CB, Out); Walker Little (OT, Out) \u00b7 46F, 55% precip, 11mph wind",
+    "injuries": [
+     "Jarrian Jones (CB, Out)",
+     "Walker Little (OT, Out)",
+     "Colston Loveland (TE, Out)"
+    ],
+    "n_inj": 12,
+    "poly_home": 0.625,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-jax-chi-2026-12-06",
+    "poly_volume": 44866.189447,
+    "kalshi_home": null,
+    "books_home": 0.6292,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": -184,
+      "ml_away": 155,
+      "spread_home": -3.5,
+      "total": 46.5
+     },
+     "FanDuel": {
+      "ml_home": -196,
+      "ml_away": 164,
+      "spread_home": -3.5,
+      "total": 47.5
+     },
+     "LowVig.ag": {
+      "ml_home": -185,
+      "ml_away": 161,
+      "spread_home": -3.5,
+      "total": 46.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -185,
+      "ml_away": 161,
+      "spread_home": -3.5,
+      "total": 46.5
+     },
+     "BetUS": {
+      "ml_home": -185,
+      "ml_away": 159,
+      "spread_home": -3.5,
+      "total": 46.0
+     },
+     "BetRivers": {
+      "ml_home": -195,
+      "ml_away": 160,
+      "spread_home": -3.5,
+      "total": 47.0
+     },
+     "MyBookie.ag": {
+      "ml_home": -194,
+      "ml_away": 157,
+      "spread_home": -3.5,
+      "total": 46.5
+     },
+     "BetMGM": {
+      "ml_home": -190,
+      "ml_away": 160,
+      "spread_home": -3.5,
+      "total": 46.5
+     },
+     "Bovada": {
+      "ml_home": -185,
+      "ml_away": 160,
+      "spread_home": -3.5,
+      "total": 46.0
+     }
+    },
+    "spread_home": -3.5,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 46.6,
+    "divs": {
+     "poly": -0.0042
+    },
+    "max_div": 0.0042,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "CIN",
+    "home": "CLE",
+    "date": "2026-12-06 18:00",
+    "date_iso": "2026-12-06T18:00Z",
+    "slug": "nfl-cin-cle-20261206",
+    "venue": "Huntington Bank Field",
+    "status": "12/6 - 1:00 PM EST",
+    "context": "CIN 8-3 @ CLE 6-5 \u00b7 6 Q/D/Out inj:  \u00b7 52F, 12% precip, 5mph wind",
+    "injuries": [],
+    "n_inj": 6,
+    "poly_home": 0.255,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-cin-cle-2026-12-06",
+    "poly_volume": 42536.536199,
+    "kalshi_home": null,
+    "books_home": 0.2737,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": 250,
+      "ml_away": -307,
+      "spread_home": 6.5,
+      "total": 42.5
+     },
+     "FanDuel": {
+      "ml_home": 235,
+      "ml_away": -290,
+      "spread_home": 6.5,
+      "total": 42.5
+     },
+     "LowVig.ag": {
+      "ml_home": 260,
+      "ml_away": -320,
+      "spread_home": 6.5,
+      "total": 43.0
+     },
+     "BetOnline.ag": {
+      "ml_home": 260,
+      "ml_away": -320,
+      "spread_home": 6.5,
+      "total": 43.0
+     },
+     "BetUS": {
+      "ml_home": 260,
+      "ml_away": -320,
+      "spread_home": 6.5,
+      "total": 43.0
+     },
+     "BetRivers": {
+      "ml_home": 250,
+      "ml_away": -315,
+      "spread_home": 7.0,
+      "total": 43.0
+     },
+     "MyBookie.ag": {
+      "ml_home": 230,
+      "ml_away": -298,
+      "spread_home": 6.5,
+      "total": 43.0
+     },
+     "BetMGM": {
+      "ml_home": 250,
+      "ml_away": -300,
+      "spread_home": 6.5,
+      "total": 43.0
+     },
+     "Bovada": {
+      "ml_home": 265,
+      "ml_away": -330,
+      "spread_home": 6.5,
+      "total": 42.5
+     }
+    },
+    "spread_home": 6.6,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 42.8,
+    "divs": {
+     "poly": -0.0187
+    },
+    "max_div": 0.0187,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "WAS",
+    "home": "TEN",
+    "date": "2026-12-06 18:00",
+    "date_iso": "2026-12-06T18:00Z",
+    "slug": "nfl-was-ten-20261206",
+    "venue": "Nissan Stadium",
+    "status": "12/6 - 1:00 PM EST",
+    "context": "WAS 5-5-1 @ TEN 1-10 \u00b7 9 Q/D/Out inj: Antonio Williams (WR, Doubtful) \u00b7 68F, 93% precip, 13mph wind",
+    "injuries": [
+     "Antonio Williams (WR, Doubtful)"
+    ],
+    "n_inj": 9,
+    "poly_home": 0.315,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-was-ten-2026-12-06",
+    "poly_volume": 63409.257806,
+    "kalshi_home": null,
+    "books_home": 0.3269,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": 185,
+      "ml_away": -222,
+      "spread_home": 4.5,
+      "total": 45.5
+     },
+     "BetUS": {
+      "ml_home": 200,
+      "ml_away": -235,
+      "spread_home": 5.0,
+      "total": 44.5
+     },
+     "FanDuel": {
+      "ml_home": 210,
+      "ml_away": -255,
+      "spread_home": 4.5,
+      "total": 45.5
+     },
+     "LowVig.ag": {
+      "ml_home": 195,
+      "ml_away": -235,
+      "spread_home": 5.0,
+      "total": 45.5
+     },
+     "BetOnline.ag": {
+      "ml_home": 195,
+      "ml_away": -235,
+      "spread_home": 5.0,
+      "total": 45.5
+     },
+     "BetRivers": {
+      "ml_home": 188,
+      "ml_away": -240,
+      "spread_home": 5.0,
+      "total": 45.5
+     },
+     "MyBookie.ag": {
+      "ml_home": 184,
+      "ml_away": -232,
+      "spread_home": 5.0,
+      "total": 45.5
+     },
+     "BetMGM": {
+      "ml_home": 195,
+      "ml_away": -235,
+      "spread_home": 4.5,
+      "total": 45.0
+     },
+     "Bovada": {
+      "ml_home": 190,
+      "ml_away": -230,
+      "spread_home": 4.5,
+      "total": 45.0
+     }
+    },
+    "spread_home": 4.8,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 45.3,
+    "divs": {
+     "poly": -0.0119
+    },
+    "max_div": 0.0119,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "GB",
+    "home": "NO",
+    "date": "2026-12-06 18:00",
+    "date_iso": "2026-12-06T18:00Z",
+    "slug": "nfl-gb-no-20261206",
+    "venue": "Caesars Superdome",
+    "status": "12/6 - 1:00 PM EST",
+    "context": "GB 6-5 @ NO 3-8 \u00b7 9 Q/D/Out inj: Tyler Shough (QB, Out)",
+    "injuries": [
+     "Tyler Shough (QB, Out)"
+    ],
+    "n_inj": 9,
+    "poly_home": 0.255,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-gb-no-2026-12-06",
+    "poly_volume": 41681.393215000004,
+    "kalshi_home": null,
+    "books_home": 0.2736,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": 247,
+      "ml_away": -304,
+      "spread_home": 6.5,
+      "total": 43.5
+     },
+     "BetUS": {
+      "ml_home": 260,
+      "ml_away": -320,
+      "spread_home": 6.5,
+      "total": 43.5
+     },
+     "FanDuel": {
+      "ml_home": 265,
+      "ml_away": -330,
+      "spread_home": 7.0,
+      "total": 43.5
+     },
+     "LowVig.ag": {
+      "ml_home": 256,
+      "ml_away": -315,
+      "spread_home": 6.5,
+      "total": 43.0
+     },
+     "BetOnline.ag": {
+      "ml_home": 256,
+      "ml_away": -315,
+      "spread_home": 6.5,
+      "total": 43.0
+     },
+     "BetRivers": {
+      "ml_home": 225,
+      "ml_away": -286,
+      "spread_home": 6.5,
+      "total": 43.5
+     },
+     "MyBookie.ag": {
+      "ml_home": 242,
+      "ml_away": -315,
+      "spread_home": 6.5,
+      "total": 43.5
+     },
+     "BetMGM": {
+      "ml_home": 250,
+      "ml_away": -300,
+      "spread_home": 6.5,
+      "total": 43.5
+     },
+     "Bovada": {
+      "ml_home": 260,
+      "ml_away": -320,
+      "spread_home": 6.5,
+      "total": 43.5
+     }
+    },
+    "spread_home": 6.6,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 43.4,
+    "divs": {
+     "poly": -0.0186
+    },
+    "max_div": 0.0186,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "SF",
+    "home": "NYG",
+    "date": "2026-12-06 18:00",
+    "date_iso": "2026-12-06T18:00Z",
+    "slug": "nfl-sf-nyg-20261206",
+    "venue": "MetLife Stadium",
+    "status": "12/6 - 1:00 PM EST",
+    "context": "SF 10-1 @ NYG 7-3-1 \u00b7 12 Q/D/Out inj: Dominick Puni (G, Doubtful) \u00b7 56F, 4% precip, 8mph wind",
+    "injuries": [
+     "Dominick Puni (G, Doubtful)"
+    ],
+    "n_inj": 12,
+    "poly_home": 0.285,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-sf-nyg-2026-12-06",
+    "poly_volume": 34277.233385,
+    "kalshi_home": null,
+    "books_home": 0.2877,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": 235,
+      "ml_away": -287,
+      "spread_home": 6.5,
+      "total": 45.5
+     },
+     "FanDuel": {
+      "ml_home": 230,
+      "ml_away": -280,
+      "spread_home": 6.5,
+      "total": 46.5
+     },
+     "LowVig.ag": {
+      "ml_home": 237,
+      "ml_away": -290,
+      "spread_home": 6.5,
+      "total": 45.5
+     },
+     "BetOnline.ag": {
+      "ml_home": 237,
+      "ml_away": -290,
+      "spread_home": 6.5,
+      "total": 45.5
+     },
+     "BetUS": {
+      "ml_home": 240,
+      "ml_away": -290,
+      "spread_home": 6.5,
+      "total": 46.0
+     },
+     "BetRivers": {
+      "ml_home": 225,
+      "ml_away": -278,
+      "spread_home": 6.5,
+      "total": 46.0
+     },
+     "MyBookie.ag": {
+      "ml_home": 233,
+      "ml_away": -300,
+      "spread_home": 6.5,
+      "total": 46.0
+     },
+     "BetMGM": {
+      "ml_home": 230,
+      "ml_away": -295,
+      "spread_home": 6.5,
+      "total": 46.0
+     },
+     "Bovada": {
+      "ml_home": 235,
+      "ml_away": -285,
+      "spread_home": 6.5,
+      "total": 46.0
+     }
+    },
+    "spread_home": 6.5,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 45.9,
+    "divs": {
+     "poly": -0.0027
+    },
+    "max_div": 0.0027,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "LAC",
+    "home": "TB",
+    "date": "2026-12-06 18:00",
+    "date_iso": "2026-12-06T18:00Z",
+    "slug": "nfl-lac-tb-20261206",
+    "venue": "Raymond James Stadium",
+    "status": "12/6 - 1:00 PM EST",
+    "context": "LAC 1-10 @ TB 3-8 \u00b7 12 Q/D/Out inj: Kimani Vidal (RB, Doubtful) \u00b7 85F, 1% precip, 11mph wind",
+    "injuries": [
+     "Kimani Vidal (RB, Doubtful)"
+    ],
+    "n_inj": 12,
+    "poly_home": 0.755,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-lac-tb-2026-12-06",
+    "poly_volume": 47288.000717,
+    "kalshi_home": null,
+    "books_home": 0.7439,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": -365,
+      "ml_away": 292,
+      "spread_home": -7.0,
+      "total": 40.5
+     },
+     "BetUS": {
+      "ml_home": -340,
+      "ml_away": 275,
+      "spread_home": -7.0,
+      "total": 40.5
+     },
+     "FanDuel": {
+      "ml_home": -350,
+      "ml_away": 280,
+      "spread_home": -6.5,
+      "total": 40.5
+     },
+     "LowVig.ag": {
+      "ml_home": -340,
+      "ml_away": 274,
+      "spread_home": -7.0,
+      "total": 40.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -340,
+      "ml_away": 274,
+      "spread_home": -7.0,
+      "total": 40.5
+     },
+     "BetRivers": {
+      "ml_home": -345,
+      "ml_away": 260,
+      "spread_home": -7.0,
+      "total": 40.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -360,
+      "ml_away": 280,
+      "spread_home": -7.0,
+      "total": 40.5
+     },
+     "BetMGM": {
+      "ml_home": -325,
+      "ml_away": 270,
+      "spread_home": -7.0,
+      "total": 40.5
+     },
+     "Bovada": {
+      "ml_home": -340,
+      "ml_away": 270,
+      "spread_home": -7.0,
+      "total": 40.5
+     }
+    },
+    "spread_home": -6.9,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 40.5,
+    "divs": {
+     "poly": 0.0111
+    },
+    "max_div": 0.0111,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "MIA",
+    "home": "DEN",
+    "date": "2026-12-06 21:05",
+    "date_iso": "2026-12-06T21:05Z",
+    "slug": "nfl-mia-den-20261206",
+    "venue": "Empower Field at Mile High",
+    "status": "12/6 - 4:05 PM EST",
+    "context": "MIA 1-10 @ DEN 8-3 \u00b7 6 Q/D/Out inj:  \u00b7 30F, 44% precip, 3mph wind",
+    "injuries": [],
+    "n_inj": 6,
+    "poly_home": 0.915,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-mia-den-2026-12-06",
+    "poly_volume": 27281.019846,
+    "kalshi_home": null,
+    "books_home": 0.9076,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": -2500,
+      "ml_away": 1160,
+      "spread_home": -16.5,
+      "total": 36.5
+     },
+     "FanDuel": {
+      "ml_home": -2000,
+      "ml_away": 1040,
+      "spread_home": -16.5,
+      "total": 36.5
+     },
+     "LowVig.ag": {
+      "ml_home": -1700,
+      "ml_away": 945,
+      "spread_home": -16.5,
+      "total": 35.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -1700,
+      "ml_away": 945,
+      "spread_home": -16.5,
+      "total": 35.5
+     },
+     "BetUS": {
+      "ml_home": -1700,
+      "ml_away": 950,
+      "spread_home": -16.5,
+      "total": 36.0
+     },
+     "BetRivers": {
+      "ml_home": -2000,
+      "ml_away": 900,
+      "spread_home": -16.5,
+      "total": 36.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -1377,
+      "ml_away": 772,
+      "spread_home": -16.5,
+      "total": 36.0
+     },
+     "BetMGM": {
+      "ml_home": -1600,
+      "ml_away": 1050,
+      "spread_home": -16.5,
+      "total": 36.0
+     },
+     "Bovada": {
+      "ml_home": -1400,
+      "ml_away": 800,
+      "spread_home": -16.5,
+      "total": 36.0
+     }
+    },
+    "spread_home": -16.5,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 36.1,
+    "divs": {
+     "poly": 0.0074
+    },
+    "max_div": 0.0074,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "PHI",
+    "home": "ARI",
+    "date": "2026-12-06 21:05",
+    "date_iso": "2026-12-06T21:05Z",
+    "slug": "nfl-phi-ari-20261206",
+    "venue": "State Farm Stadium",
+    "status": "12/6 - 4:05 PM EST",
+    "context": "PHI 4-7 @ ARI 3-9 \u00b7 14 Q/D/Out inj: Cody Simon (LB, Out); Bam Knight (RB, Doubtful)",
+    "injuries": [
+     "Cody Simon (LB, Out)",
+     "Bam Knight (RB, Doubtful)"
+    ],
+    "n_inj": 14,
+    "poly_home": 0.325,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-phi-ari-2026-12-06",
+    "poly_volume": 26151.659342,
+    "kalshi_home": null,
+    "books_home": 0.3365,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": 171,
+      "ml_away": -204,
+      "spread_home": 4.5,
+      "total": 38.5
+     },
+     "BetUS": {
+      "ml_home": 195,
+      "ml_away": -230,
+      "spread_home": 4.5,
+      "total": 38.0
+     },
+     "FanDuel": {
+      "ml_home": 180,
+      "ml_away": -215,
+      "spread_home": 4.5,
+      "total": 38.5
+     },
+     "BetOnline.ag": {
+      "ml_home": 192,
+      "ml_away": -230,
+      "spread_home": 4.5,
+      "total": 38.0
+     },
+     "LowVig.ag": {
+      "ml_home": 192,
+      "ml_away": -230,
+      "spread_home": 4.5,
+      "total": 38.0
+     },
+     "BetRivers": {
+      "ml_home": 185,
+      "ml_away": -235,
+      "spread_home": 5.5,
+      "total": 37.5
+     },
+     "MyBookie.ag": {
+      "ml_home": 182,
+      "ml_away": -228,
+      "spread_home": 4.5,
+      "total": 38.0
+     },
+     "BetMGM": {
+      "ml_home": 180,
+      "ml_away": -220,
+      "spread_home": 4.5,
+      "total": 38.0
+     },
+     "Bovada": {
+      "ml_home": 190,
+      "ml_away": -230,
+      "spread_home": 4.5,
+      "total": 38.0
+     }
+    },
+    "spread_home": 4.6,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 38.1,
+    "divs": {
+     "poly": -0.0115
+    },
+    "max_div": 0.0115,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "CAR",
+    "home": "MIN",
+    "date": "2026-12-06 21:25",
+    "date_iso": "2026-12-06T21:25Z",
+    "slug": "nfl-car-min-20261206",
+    "venue": "U.S. Bank Stadium",
+    "status": "12/6 - 4:25 PM EST",
+    "context": "CAR 6-5 @ MIN 8-3 \u00b7 6 Q/D/Out inj: ",
+    "injuries": [],
+    "n_inj": 6,
+    "poly_home": 0.725,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-car-min-2026-12-06",
+    "poly_volume": 28087.738441999998,
+    "kalshi_home": null,
+    "books_home": 0.7107,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": -270,
+      "ml_away": 221,
+      "spread_home": -6.5,
+      "total": 43.5
+     },
+     "BetUS": {
+      "ml_home": -280,
+      "ml_away": 235,
+      "spread_home": -6.5,
+      "total": 44.5
+     },
+     "FanDuel": {
+      "ml_home": -290,
+      "ml_away": 235,
+      "spread_home": -6.5,
+      "total": 43.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -285,
+      "ml_away": 234,
+      "spread_home": -6.5,
+      "total": 44.0
+     },
+     "LowVig.ag": {
+      "ml_home": -285,
+      "ml_away": 234,
+      "spread_home": -6.5,
+      "total": 44.0
+     },
+     "BetRivers": {
+      "ml_home": -305,
+      "ml_away": 230,
+      "spread_home": -6.5,
+      "total": 43.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -297,
+      "ml_away": 229,
+      "spread_home": -6.5,
+      "total": 44.0
+     },
+     "BetMGM": {
+      "ml_home": -285,
+      "ml_away": 230,
+      "spread_home": -6.5,
+      "total": 44.0
+     },
+     "Bovada": {
+      "ml_home": -285,
+      "ml_away": 235,
+      "spread_home": -6.5,
+      "total": 44.0
+     }
+    },
+    "spread_home": -6.5,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 43.9,
+    "divs": {
+     "poly": 0.0143
+    },
+    "max_div": 0.0143,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "BUF",
+    "home": "NE",
+    "date": "2026-12-06 21:25",
+    "date_iso": "2026-12-06T21:25Z",
+    "slug": "nfl-buf-ne-20261206",
+    "venue": "Gillette Stadium",
+    "status": "12/6 - 4:25 PM EST",
+    "context": "BUF 10-1 @ NE 6-5 \u00b7 5 Q/D/Out inj: Drake Maye (QB, Out) \u00b7 43F, 4% precip, 3mph wind",
+    "injuries": [
+     "Drake Maye (QB, Out)"
+    ],
+    "n_inj": 5,
+    "poly_home": 0.185,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-buf-ne-2026-12-06",
+    "poly_volume": 33003.233173,
+    "kalshi_home": null,
+    "books_home": 0.1973,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": 374,
+      "ml_away": -486,
+      "spread_home": 9.5,
+      "total": 42.5
+     },
+     "FanDuel": {
+      "ml_home": 450,
+      "ml_away": -600,
+      "spread_home": 9.5,
+      "total": 43.5
+     },
+     "BetOnline.ag": {
+      "ml_home": 364,
+      "ml_away": -470,
+      "spread_home": 9.5,
+      "total": 43.0
+     },
+     "BetUS": {
+      "ml_home": 370,
+      "ml_away": -470,
+      "spread_home": 10.0,
+      "total": 43.0
+     },
+     "LowVig.ag": {
+      "ml_home": 364,
+      "ml_away": -470,
+      "spread_home": 9.5,
+      "total": 43.0
+     },
+     "BetRivers": {
+      "ml_home": 430,
+      "ml_away": -590,
+      "spread_home": 10.0,
+      "total": 43.0
+     },
+     "MyBookie.ag": {
+      "ml_home": 380,
+      "ml_away": -549,
+      "spread_home": 10.0,
+      "total": 43.0
+     },
+     "BetMGM": {
+      "ml_home": 400,
+      "ml_away": -500,
+      "spread_home": 9.5,
+      "total": 43.0
+     },
+     "Bovada": {
+      "ml_home": 365,
+      "ml_away": -480,
+      "spread_home": 9.5,
+      "total": 43.0
+     }
+    },
+    "spread_home": 9.7,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 43.0,
+    "divs": {
+     "poly": -0.0123
+    },
+    "max_div": 0.0123,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "HOU",
+    "home": "PIT",
+    "date": "2026-12-07 01:20",
+    "date_iso": "2026-12-07T01:20Z",
+    "slug": "nfl-hou-pit-20261207",
+    "venue": "Acrisure Stadium",
+    "status": "12/6 - 8:20 PM EST",
+    "context": "HOU 5-6 @ PIT 7-4 \u00b7 11 Q/D/Out inj:  \u00b7 56F, 95% precip, 12mph wind",
+    "injuries": [],
+    "n_inj": 11,
+    "poly_home": 0.445,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-hou-pit-2026-12-06",
+    "poly_volume": 35966.333727,
+    "kalshi_home": null,
+    "books_home": 0.4462,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": 116,
+      "ml_away": -136,
+      "spread_home": 2.5,
+      "total": 39.5
+     },
+     "FanDuel": {
+      "ml_home": 116,
+      "ml_away": -136,
+      "spread_home": 2.5,
+      "total": 39.5
+     },
+     "BetUS": {
+      "ml_home": 115,
+      "ml_away": -135,
+      "spread_home": 2.0,
+      "total": 39.5
+     },
+     "LowVig.ag": {
+      "ml_home": 115,
+      "ml_away": -135,
+      "spread_home": 2.5,
+      "total": 39.5
+     },
+     "BetOnline.ag": {
+      "ml_home": 115,
+      "ml_away": -135,
+      "spread_home": 2.5,
+      "total": 39.5
+     },
+     "BetRivers": {
+      "ml_home": 114,
+      "ml_away": -137,
+      "spread_home": 2.5,
+      "total": 39.5
+     },
+     "MyBookie.ag": {
+      "ml_home": 114,
+      "ml_away": -140,
+      "spread_home": 2.5,
+      "total": 39.5
+     },
+     "BetMGM": {
+      "ml_home": 115,
+      "ml_away": -135,
+      "spread_home": 2.5,
+      "total": 39.5
+     },
+     "Bovada": {
+      "ml_home": 117,
+      "ml_away": -137,
+      "spread_home": 2.0,
+      "total": 39.0
+     }
+    },
+    "spread_home": 2.4,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 39.4,
+    "divs": {
+     "poly": -0.0012
+    },
+    "max_div": 0.0012,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "DAL",
+    "home": "SEA",
+    "date": "2026-12-08 01:15",
+    "date_iso": "2026-12-08T01:15Z",
+    "slug": "nfl-dal-sea-20261208",
+    "venue": "Lumen Field",
+    "status": "12/7 - 8:15 PM EST",
+    "context": "DAL 5-7 @ SEA 6-5 \u00b7 10 Q/D/Out inj: T.J. Bass (G, Doubtful) \u00b7 41F, 2% precip, 3mph wind",
+    "injuries": [
+     "T.J. Bass (G, Doubtful)"
+    ],
+    "n_inj": 10,
+    "poly_home": 0.73,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-dal-sea-2026-12-07",
+    "poly_volume": 30345.346081,
+    "kalshi_home": null,
+    "books_home": 0.7245,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": -299,
+      "ml_away": 243,
+      "spread_home": -6.5,
+      "total": 51.5
+     },
+     "FanDuel": {
+      "ml_home": -330,
+      "ml_away": 265,
+      "spread_home": -6.5,
+      "total": 51.5
+     },
+     "BetUS": {
+      "ml_home": -300,
+      "ml_away": 250,
+      "spread_home": -6.5,
+      "total": 51.5
+     },
+     "LowVig.ag": {
+      "ml_home": -300,
+      "ml_away": 245,
+      "spread_home": -6.5,
+      "total": 51.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -300,
+      "ml_away": 245,
+      "spread_home": -6.5,
+      "total": 51.5
+     },
+     "BetRivers": {
+      "ml_home": -345,
+      "ml_away": 265,
+      "spread_home": -6.5,
+      "total": 51.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -300,
+      "ml_away": 232,
+      "spread_home": -6.5,
+      "total": 51.5
+     },
+     "BetMGM": {
+      "ml_home": -300,
+      "ml_away": 250,
+      "spread_home": -6.5,
+      "total": 52.0
+     },
+     "Bovada": {
+      "ml_home": -295,
+      "ml_away": 245,
+      "spread_home": -6.5,
+      "total": 51.5
+     }
+    },
+    "spread_home": -6.5,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 51.6,
+    "divs": {
+     "poly": 0.0055
+    },
+    "max_div": 0.0055,
+    "flagged": false
+   }
+  ],
+  "unmatched": [],
+  "odds_cached": false,
+  "n_games": 14
+ },
+ "nba": {
+  "rows": [],
+  "unmatched": [],
+  "odds_cached": false,
+  "n_games": 0
+ },
+ "mlb": {
+  "rows": [],
+  "unmatched": [
+   {
+    "game": "CLE @ CIN",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "TOR @ PIT",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "PHI @ DET",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "ATL @ BAL",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "NYY @ TOR",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "MIA @ NYM",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "STL @ MIA",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "TEX @ KC",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "CHC @ ATH",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "ARI @ SF",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "CHW @ LAD",
+    "reason": "team not in table"
+   },
+   {
+    "game": "COL @ ARI",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "SD @ SEA",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "LAA @ MIL",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "WSH @ HOU",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "TB @ MIN",
+    "reason": "no market data from any source"
+   }
+  ],
+  "odds_cached": false,
+  "n_games": 16
+ }
+}
