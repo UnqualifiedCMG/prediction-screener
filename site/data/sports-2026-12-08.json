@@ -6,10 +6,188 @@
   "n_games": 0
  },
  "nba": {
-  "rows": [],
+  "rows": [
+   {
+    "league": "NBA",
+    "away": "BOS",
+    "home": "ATL",
+    "date": "2026-12-09 00:00",
+    "date_iso": "2026-12-09T00:00Z",
+    "slug": "nba-bos-atl-20261209",
+    "venue": "State Farm Arena",
+    "status": "12/8 - 7:00 PM EST",
+    "context": "BOS 15-8 @ ATL 14-8 \u00b7 5 Q/D/Out inj: Luguentz Dort (G, Out); Asa Newell (F, Out)",
+    "injuries": [
+     "Luguentz Dort (G, Out)",
+     "Asa Newell (F, Out)",
+     "CJ McCollum (G, Out)"
+    ],
+    "n_inj": 5,
+    "poly_home": 0.355,
+    "poly_url": "https://polymarket.us/sports/nba/nba-bos-atl-2026-12-08",
+    "poly_volume": 850335.4986020001,
+    "kalshi_home": null,
+    "books_home": 0.3599,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": 171,
+      "ml_away": -205,
+      "spread_home": 5.5,
+      "total": 217.5
+     },
+     "BetRivers": {
+      "ml_home": 165,
+      "ml_away": -210,
+      "spread_home": 5.5,
+      "total": 217.5
+     },
+     "FanDuel": {
+      "ml_home": 160,
+      "ml_away": -190,
+      "spread_home": 5.5,
+      "total": 217.5
+     },
+     "LowVig.ag": {
+      "ml_home": 175,
+      "ml_away": -200,
+      "spread_home": 5.0,
+      "total": 217.0
+     },
+     "BetOnline.ag": {
+      "ml_home": 174,
+      "ml_away": -200,
+      "spread_home": 5.5,
+      "total": 217.0
+     },
+     "BetMGM": {
+      "ml_home": 165,
+      "ml_away": -200,
+      "total": 217.5
+     },
+     "Bovada": {
+      "ml_home": 170,
+      "ml_away": -200,
+      "spread_home": 5.0,
+      "total": 217.5
+     },
+     "MyBookie.ag": {
+      "ml_home": 160,
+      "ml_away": -190,
+      "spread_home": 5.0,
+      "total": 217.0
+     },
+     "BetUS": {
+      "ml_home": 167,
+      "ml_away": -195,
+      "spread_home": 5.5,
+      "total": 217.0
+     }
+    },
+    "spread_home": 5.3,
+    "n_spread_books": 8,
+    "spread_flags": [],
+    "total": 217.3,
+    "divs": {
+     "poly": -0.0049
+    },
+    "max_div": 0.0049,
+    "flagged": false
+   },
+   {
+    "league": "NBA",
+    "away": "SA",
+    "home": "MEM",
+    "date": "2026-12-09 02:30",
+    "date_iso": "2026-12-09T02:30Z",
+    "slug": "nba-sa-mem-20261209",
+    "venue": "FedExForum",
+    "status": "12/8 - 9:30 PM EST",
+    "context": "SA 19-5 @ MEM 16-8 \u00b7 9 Q/D/Out inj: Luke Kornet (C, Out); Tobias Harris (F, Out)",
+    "injuries": [
+     "Luke Kornet (C, Out)",
+     "Tobias Harris (F, Out)",
+     "Jayden Quaintance (F, Out)",
+     "Ty Jerome (G, Out)",
+     "Jerami Grant (F, Out)",
+     "Scotty Pippen Jr. (G, Out)"
+    ],
+    "n_inj": 9,
+    "poly_home": 0.215,
+    "poly_url": "https://polymarket.us/sports/nba/nba-sas-mem-2026-12-08",
+    "poly_volume": 680808.0468899999,
+    "kalshi_home": null,
+    "books_home": 0.2341,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": 312,
+      "ml_away": -395,
+      "spread_home": 9.5,
+      "total": 217.5
+     },
+     "FanDuel": {
+      "ml_home": 310,
+      "ml_away": -400,
+      "spread_home": 9.5,
+      "total": 217.5
+     },
+     "BetRivers": {
+      "ml_home": 300,
+      "ml_away": -400,
+      "spread_home": 9.5,
+      "total": 217.5
+     },
+     "BetOnline.ag": {
+      "ml_home": 313,
+      "ml_away": -395,
+      "spread_home": 9.5,
+      "total": 217.0
+     },
+     "LowVig.ag": {
+      "ml_home": 318,
+      "ml_away": -390,
+      "spread_home": 9.5,
+      "total": 217.0
+     },
+     "BetMGM": {
+      "ml_home": 310,
+      "ml_away": -375,
+      "total": 216.5
+     },
+     "Bovada": {
+      "ml_home": 305,
+      "ml_away": -410,
+      "spread_home": 9.5,
+      "total": 217.0
+     },
+     "MyBookie.ag": {
+      "ml_home": 300,
+      "ml_away": -400,
+      "spread_home": 9.5,
+      "total": 217.0
+     },
+     "BetUS": {
+      "ml_home": 320,
+      "ml_away": -400,
+      "spread_home": 9.5,
+      "total": 217.0
+     }
+    },
+    "spread_home": 9.5,
+    "n_spread_books": 8,
+    "spread_flags": [],
+    "total": 217.1,
+    "divs": {
+     "poly": -0.0191
+    },
+    "max_div": 0.0191,
+    "flagged": false
+   }
+  ],
   "unmatched": [],
   "odds_cached": false,
-  "n_games": 0
+  "n_games": 2
  },
  "mlb": {
   "rows": [],
