@@ -1,0 +1,175 @@
+{
+ "nfl": {
+  "rows": [
+   {
+    "league": "NFL",
+    "away": "PIT",
+    "home": "JAX",
+    "date": "2026-12-15 01:15",
+    "date_iso": "2026-12-15T01:15Z",
+    "slug": "nfl-pit-jax-20261215",
+    "venue": "EverBank Stadium",
+    "status": "12/14 - 8:15 PM EST",
+    "context": "PIT 8-4 @ JAX 8-4 \u00b7 6 Q/D/Out inj: Donte Kent (CB, Out); Jack Sawyer (LB, Out) \u00b7 67F, 85% precip, 6mph wind",
+    "injuries": [
+     "Donte Kent (CB, Out)",
+     "Jack Sawyer (LB, Out)",
+     "Brandin Echols (CB, Out)",
+     "Parker Washington (WR, Out)"
+    ],
+    "n_inj": 6,
+    "poly_home": 0.725,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-pit-jax-2026-12-14",
+    "poly_volume": 129245.692173,
+    "kalshi_home": null,
+    "books_home": 0.7142,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": -290,
+      "ml_away": 237,
+      "spread_home": -6.5,
+      "total": 37.5
+     },
+     "BetUS": {
+      "ml_home": -290,
+      "ml_away": 240,
+      "spread_home": -6.5,
+      "total": 37.5
+     },
+     "FanDuel": {
+      "ml_home": -300,
+      "ml_away": 245,
+      "spread_home": -6.5,
+      "total": 37.5
+     },
+     "LowVig.ag": {
+      "ml_home": -290,
+      "ml_away": 237,
+      "spread_home": -6.0,
+      "total": 37.0
+     },
+     "BetOnline.ag": {
+      "ml_home": -290,
+      "ml_away": 237,
+      "spread_home": -6.0,
+      "total": 37.0
+     },
+     "BetRivers": {
+      "ml_home": -278,
+      "ml_away": 220,
+      "spread_home": -6.5,
+      "total": 37.5
+     },
+     "BetMGM": {
+      "ml_home": -295,
+      "ml_away": 240,
+      "spread_home": -6.5,
+      "total": 37.5
+     },
+     "Bovada": {
+      "ml_home": -285,
+      "ml_away": 235,
+      "spread_home": -6.5,
+      "total": 37.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -300,
+      "ml_away": 232,
+      "spread_home": -6.5,
+      "total": 37.5
+     }
+    },
+    "spread_home": -6.4,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 37.4,
+    "divs": {
+     "poly": 0.0108
+    },
+    "max_div": 0.0108,
+    "flagged": false
+   }
+  ],
+  "unmatched": [],
+  "odds_cached": false,
+  "n_games": 1
+ },
+ "nba": {
+  "rows": [],
+  "unmatched": [],
+  "odds_cached": false,
+  "n_games": 0
+ },
+ "mlb": {
+  "rows": [],
+  "unmatched": [
+   {
+    "game": "CLE @ CIN",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "TOR @ PIT",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "PHI @ DET",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "ATL @ BAL",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "NYY @ TOR",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "MIA @ NYM",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "STL @ MIA",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "TEX @ KC",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "CHC @ ATH",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "ARI @ SF",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "CHW @ LAD",
+    "reason": "team not in table"
+   },
+   {
+    "game": "COL @ ARI",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "SD @ SEA",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "LAA @ MIL",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "WSH @ HOU",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "TB @ MIN",
+    "reason": "no market data from any source"
+   }
+  ],
+  "odds_cached": false,
+  "n_games": 16
+ }
+}
