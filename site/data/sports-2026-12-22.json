@@ -1,0 +1,365 @@
+{
+ "nfl": {
+  "rows": [],
+  "unmatched": [],
+  "odds_cached": false,
+  "n_games": 0
+ },
+ "nba": {
+  "rows": [
+   {
+    "league": "NBA",
+    "away": "TOR",
+    "home": "WSH",
+    "date": "2026-12-23 00:00",
+    "date_iso": "2026-12-23T00:00Z",
+    "slug": "nba-tor-wsh-20261223",
+    "venue": "Capital One Arena",
+    "status": "12/22 - 7:00 PM EST",
+    "context": "TOR 12-16 @ WSH 10-19 \u00b7 6 Q/D/Out inj: Trayce Jackson-Davis (F, Out); Scottie Barnes (F, Out)",
+    "injuries": [
+     "Trayce Jackson-Davis (F, Out)",
+     "Scottie Barnes (F, Out)",
+     "Kawhi Leonard (F, Out)",
+     "Tristan Vukcevic (F, Out)",
+     "Justin Champagnie (F, Out)",
+     "Jamir Watkins (G, Out)"
+    ],
+    "n_inj": 6,
+    "poly_home": 0.505,
+    "poly_url": "https://polymarket.us/sports/nba/nba-tor-was-2026-12-22",
+    "poly_volume": 192679.24339,
+    "kalshi_home": null,
+    "books_home": 0.5164,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": -117,
+      "ml_away": -101,
+      "spread_home": -1.5,
+      "total": 221.5
+     },
+     "LowVig.ag": {
+      "ml_home": -118,
+      "ml_away": 102,
+      "spread_home": -1.0,
+      "total": 220.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -120,
+      "ml_away": 100,
+      "spread_home": -1.0,
+      "total": 220.5
+     },
+     "Bovada": {
+      "ml_home": -115,
+      "ml_away": -105,
+      "spread_home": -1.0,
+      "total": 221.0
+     },
+     "FanDuel": {
+      "ml_home": -112,
+      "ml_away": -104,
+      "spread_home": -1.5,
+      "total": 221.5
+     },
+     "BetRivers": {
+      "ml_home": -114,
+      "ml_away": -106,
+      "spread_home": 0.5,
+      "total": 221.5
+     },
+     "BetMGM": {
+      "ml_home": -118,
+      "ml_away": 100,
+      "spread_home": -1.5,
+      "total": 220.5
+     },
+     "BetUS": {
+      "ml_home": -120,
+      "ml_away": 100,
+      "spread_home": -1.0,
+      "total": 220.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -118,
+      "ml_away": -103,
+      "spread_home": -1.0,
+      "total": 221.0
+     }
+    },
+    "spread_home": -1.0,
+    "n_spread_books": 9,
+    "spread_flags": [
+     {
+      "book": "BetRivers",
+      "point": 0.5,
+      "off": 1.5
+     }
+    ],
+    "total": 220.9,
+    "divs": {
+     "poly": -0.0114
+    },
+    "max_div": 0.0114,
+    "flagged": true
+   },
+   {
+    "league": "NBA",
+    "away": "DET",
+    "home": "OKC",
+    "date": "2026-12-23 01:00",
+    "date_iso": "2026-12-23T01:00Z",
+    "slug": "nba-det-okc-20261223",
+    "venue": "Paycom Center",
+    "status": "12/22 - 8:00 PM EST",
+    "context": "DET 16-12 @ OKC 15-13 \u00b7 9 Q/D/Out inj: Jalen Duren (C, Out); Cade Cunningham (G, Out)",
+    "injuries": [
+     "Jalen Duren (C, Out)",
+     "Cade Cunningham (G, Out)",
+     "Taurean Prince (F, Out)",
+     "Alex Caruso (G, Out)",
+     "Ajay Mitchell (G, Out)",
+     "Jalen Williams (G, Out)"
+    ],
+    "n_inj": 9,
+    "poly_home": 0.525,
+    "poly_url": "https://polymarket.us/sports/nba/nba-det-okc-2026-12-22",
+    "poly_volume": 165873.007993,
+    "kalshi_home": null,
+    "books_home": 0.522,
+    "n_books": 9,
+    "books": {
+     "FanDuel": {
+      "ml_home": -122,
+      "ml_away": 104,
+      "spread_home": -1.5,
+      "total": 218.5
+     },
+     "DraftKings": {
+      "ml_home": -118,
+      "ml_away": 100,
+      "spread_home": -1.5,
+      "total": 218.5
+     },
+     "LowVig.ag": {
+      "ml_home": -118,
+      "ml_away": 102,
+      "spread_home": -1.0,
+      "total": 218.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -120,
+      "ml_away": 100,
+      "spread_home": -1.0,
+      "total": 218.5
+     },
+     "BetMGM": {
+      "ml_home": -120,
+      "ml_away": 100,
+      "spread_home": -1.5,
+      "total": 218.5
+     },
+     "Bovada": {
+      "ml_home": -115,
+      "ml_away": -105,
+      "spread_home": -1.0,
+      "total": 219.0
+     },
+     "BetRivers": {
+      "ml_home": -129,
+      "ml_away": 107,
+      "spread_home": -1.5,
+      "total": 219.5
+     },
+     "BetUS": {
+      "ml_home": -115,
+      "ml_away": -105,
+      "spread_home": -1.5,
+      "total": 218.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -122,
+      "ml_away": 100,
+      "spread_home": -1.5,
+      "total": 219.0
+     }
+    },
+    "spread_home": -1.3,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 218.7,
+    "divs": {
+     "poly": 0.003
+    },
+    "max_div": 0.003,
+    "flagged": false
+   },
+   {
+    "league": "NBA",
+    "away": "DAL",
+    "home": "GS",
+    "date": "2026-12-23 03:30",
+    "date_iso": "2026-12-23T03:30Z",
+    "slug": "nba-dal-gs-20261223",
+    "venue": "Chase Center",
+    "status": "12/22 - 10:30 PM EST",
+    "context": "DAL 16-11 @ GS 15-13 \u00b7 10 Q/D/Out inj: Jett Howard (G, Out); Sergio de Larrea (F, Out)",
+    "injuries": [
+     "Jett Howard (G, Out)",
+     "Sergio de Larrea (F, Out)",
+     "Tarik Biberovic (F, Out)",
+     "De'Anthony Melton (G, Out)",
+     "Moses Moody (G, Out)",
+     "Jimmy Butler III (F, Out)"
+    ],
+    "n_inj": 10,
+    "poly_home": 0.575,
+    "poly_url": "https://polymarket.us/sports/nba/nba-dal-gsw-2026-12-22",
+    "poly_volume": 174511.232056,
+    "kalshi_home": null,
+    "books_home": 0.5703,
+    "n_books": 9,
+    "books": {
+     "FanDuel": {
+      "ml_home": -152,
+      "ml_away": 128,
+      "spread_home": -3.5,
+      "total": 227.5
+     },
+     "BetRivers": {
+      "ml_home": -155,
+      "ml_away": 128,
+      "spread_home": -3.5,
+      "total": 227.5
+     },
+     "DraftKings": {
+      "ml_home": -148,
+      "ml_away": 124,
+      "spread_home": -2.5,
+      "total": 227.5
+     },
+     "BetMGM": {
+      "ml_home": -145,
+      "ml_away": 125,
+      "spread_home": -2.5,
+      "total": 227.5
+     },
+     "LowVig.ag": {
+      "ml_home": -141,
+      "ml_away": 124,
+      "spread_home": -3.0,
+      "total": 227.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -142,
+      "ml_away": 122,
+      "spread_home": -3.0,
+      "total": 227.5
+     },
+     "Bovada": {
+      "ml_home": -145,
+      "ml_away": 125,
+      "spread_home": -3.0,
+      "total": 227.5
+     },
+     "BetUS": {
+      "ml_home": -135,
+      "ml_away": 115,
+      "spread_home": -3.0,
+      "total": 227.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -151,
+      "ml_away": 123,
+      "spread_home": -3.0,
+      "total": 227.5
+     }
+    },
+    "spread_home": -3.0,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 227.5,
+    "divs": {
+     "poly": 0.0047
+    },
+    "max_div": 0.0047,
+    "flagged": false
+   }
+  ],
+  "unmatched": [],
+  "odds_cached": false,
+  "n_games": 3
+ },
+ "mlb": {
+  "rows": [],
+  "unmatched": [
+   {
+    "game": "CLE @ CIN",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "TOR @ PIT",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "PHI @ DET",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "ATL @ BAL",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "NYY @ TOR",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "MIA @ NYM",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "STL @ MIA",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "TEX @ KC",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "CHC @ ATH",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "ARI @ SF",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "CHW @ LAD",
+    "reason": "team not in table"
+   },
+   {
+    "game": "COL @ ARI",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "SD @ SEA",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "LAA @ MIL",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "WSH @ HOU",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "TB @ MIN",
+    "reason": "no market data from any source"
+   }
+  ],
+  "odds_cached": false,
+  "n_games": 16
+ }
+}
