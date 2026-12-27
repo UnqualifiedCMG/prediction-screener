@@ -1,0 +1,1930 @@
+{
+ "nfl": {
+  "rows": [
+   {
+    "league": "NFL",
+    "away": "TB",
+    "home": "ATL",
+    "date": "2026-12-27 18:00",
+    "date_iso": "2026-12-27T18:00Z",
+    "slug": "nfl-tb-atl-20261227",
+    "venue": "Mercedes-Benz Stadium",
+    "status": "12/27 - 1:00 PM EST",
+    "context": "TB 5-9 @ ATL 4-10 \u00b7 12 Q/D/Out inj: Easton Stick (QB, Out); Antoine Winfield Jr. (S, Out)",
+    "injuries": [
+     "Easton Stick (QB, Out)",
+     "Antoine Winfield Jr. (S, Out)",
+     "Jack Pyburn (LB, Out)",
+     "Jack Strand (QB, Out)",
+     "C.J. Henderson (CB, Out)",
+     "Austin Hooper (TE, Out)"
+    ],
+    "n_inj": 12,
+    "poly_home": 0.375,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-tb-atl-2026-12-27",
+    "poly_volume": 1778946.889279,
+    "kalshi_home": null,
+    "books_home": 0.3877,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": 151,
+      "ml_away": -180,
+      "spread_home": 3.5,
+      "total": 40.5
+     },
+     "FanDuel": {
+      "ml_home": 152,
+      "ml_away": -180,
+      "spread_home": 3.5,
+      "total": 40.5
+     },
+     "BetUS": {
+      "ml_home": 146,
+      "ml_away": -170,
+      "spread_home": 3.0,
+      "total": 40.5
+     },
+     "BetOnline.ag": {
+      "ml_home": 149,
+      "ml_away": -170,
+      "spread_home": 3.0,
+      "total": 40.5
+     },
+     "LowVig.ag": {
+      "ml_home": 149,
+      "ml_away": -170,
+      "spread_home": 3.0,
+      "total": 40.5
+     },
+     "BetRivers": {
+      "ml_home": 140,
+      "ml_away": -177,
+      "spread_home": 3.0,
+      "total": 40.5
+     },
+     "MyBookie.ag": {
+      "ml_home": 149,
+      "ml_away": -176,
+      "spread_home": 3.0,
+      "total": 41.0
+     },
+     "BetMGM": {
+      "ml_home": 145,
+      "ml_away": -175,
+      "spread_home": 3.0,
+      "total": 40.5
+     },
+     "Bovada": {
+      "ml_home": 153,
+      "ml_away": -178,
+      "spread_home": 3.0,
+      "total": 40.5
+     }
+    },
+    "spread_home": 3.1,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 40.6,
+    "divs": {
+     "poly": -0.0127
+    },
+    "max_div": 0.0127,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "LAC",
+    "home": "MIA",
+    "date": "2026-12-27 18:00",
+    "date_iso": "2026-12-27T18:00Z",
+    "slug": "nfl-lac-mia-20261227",
+    "venue": "Hard Rock Stadium",
+    "status": "12/27 - 1:00 PM EST",
+    "context": "LAC 2-12 @ MIA 1-13 \u00b7 15 Q/D/Out inj: Greg Desrosiers Jr. (RB, Out); Jake Browning (QB, Out) \u00b7 79F, 7% precip, 4mph wind",
+    "injuries": [
+     "Greg Desrosiers Jr. (RB, Out)",
+     "Jake Browning (QB, Out)",
+     "RJ Mickens (S, Out)",
+     "Carlos Washington Jr. (RB, Out)",
+     "JuJu Brents (CB, Out)",
+     "Brady Cook (QB, Out)"
+    ],
+    "n_inj": 15,
+    "poly_home": 0.335,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-lac-mia-2026-12-27",
+    "poly_volume": 342475.115665,
+    "kalshi_home": null,
+    "books_home": 0.3379,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": 188,
+      "ml_away": -226,
+      "spread_home": 4.5,
+      "total": 42.5
+     },
+     "FanDuel": {
+      "ml_home": 188,
+      "ml_away": -225,
+      "spread_home": 4.5,
+      "total": 42.5
+     },
+     "BetUS": {
+      "ml_home": 185,
+      "ml_away": -220,
+      "spread_home": 4.0,
+      "total": 42.5
+     },
+     "BetOnline.ag": {
+      "ml_home": 186,
+      "ml_away": -220,
+      "spread_home": 4.0,
+      "total": 42.5
+     },
+     "LowVig.ag": {
+      "ml_home": 186,
+      "ml_away": -220,
+      "spread_home": 4.5,
+      "total": 42.5
+     },
+     "BetRivers": {
+      "ml_home": 175,
+      "ml_away": -225,
+      "spread_home": 4.5,
+      "total": 41.5
+     },
+     "MyBookie.ag": {
+      "ml_home": 188,
+      "ml_away": -226,
+      "spread_home": 4.0,
+      "total": 42.5
+     },
+     "BetMGM": {
+      "ml_home": 185,
+      "ml_away": -225,
+      "spread_home": 4.5,
+      "total": 42.5
+     },
+     "Bovada": {
+      "ml_home": 176,
+      "ml_away": -215,
+      "spread_home": 4.5,
+      "total": 42.5
+     }
+    },
+    "spread_home": 4.3,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 42.4,
+    "divs": {
+     "poly": -0.0029
+    },
+    "max_div": 0.0029,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "ARI",
+    "home": "NO",
+    "date": "2026-12-27 18:00",
+    "date_iso": "2026-12-27T18:00Z",
+    "slug": "nfl-ari-no-20261227",
+    "venue": "Caesars Superdome",
+    "status": "12/27 - 1:00 PM EST",
+    "context": "ARI 4-10 @ NO 4-10 \u00b7 12 Q/D/Out inj: Wydett Williams Jr. (S, Out); Lake McRee (TE, Out)",
+    "injuries": [
+     "Wydett Williams Jr. (S, Out)",
+     "Lake McRee (TE, Out)",
+     "Evan Hull (RB, Out)",
+     "Nathan Shepherd (DT, Out)",
+     "Asim Richards (OT, Out)",
+     "Tyler Shough (QB, Out)"
+    ],
+    "n_inj": 12,
+    "poly_home": 0.765,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-ari-no-2026-12-27",
+    "poly_volume": 1380276.363635,
+    "kalshi_home": null,
+    "books_home": 0.7577,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": -371,
+      "ml_away": 296,
+      "spread_home": -7.5,
+      "total": 44.5
+     },
+     "BetUS": {
+      "ml_home": -360,
+      "ml_away": 290,
+      "spread_home": -9.0,
+      "total": 44.0
+     },
+     "FanDuel": {
+      "ml_home": -405,
+      "ml_away": 320,
+      "spread_home": -7.5,
+      "total": 44.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -380,
+      "ml_away": 303,
+      "spread_home": -8.0,
+      "total": 44.0
+     },
+     "LowVig.ag": {
+      "ml_home": -380,
+      "ml_away": 303,
+      "spread_home": -8.0,
+      "total": 44.0
+     },
+     "BetRivers": {
+      "ml_home": -360,
+      "ml_away": 270,
+      "spread_home": -7.5,
+      "total": 44.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -391,
+      "ml_away": 310,
+      "spread_home": -8.0,
+      "total": 44.0
+     },
+     "BetMGM": {
+      "ml_home": -350,
+      "ml_away": 290,
+      "spread_home": -7.5,
+      "total": 44.5
+     },
+     "Bovada": {
+      "ml_home": -370,
+      "ml_away": 290,
+      "spread_home": -8.0,
+      "total": 44.5
+     }
+    },
+    "spread_home": -7.9,
+    "n_spread_books": 9,
+    "spread_flags": [
+     {
+      "book": "BetUS",
+      "point": -9.0,
+      "off": -1.1
+     }
+    ],
+    "total": 44.3,
+    "divs": {
+     "poly": 0.0073
+    },
+    "max_div": 0.0073,
+    "flagged": true
+   },
+   {
+    "league": "NFL",
+    "away": "NE",
+    "home": "NYJ",
+    "date": "2026-12-27 18:00",
+    "date_iso": "2026-12-27T18:00Z",
+    "slug": "nfl-ne-nyj-20261227",
+    "venue": "MetLife Stadium",
+    "status": "12/27 - 1:00 PM EST",
+    "context": "NE 8-6 @ NYJ 5-9 \u00b7 12 Q/D/Out inj: Karon Prunty (CB, Out); Dametrious Crownover (OT, Out) \u00b7 46F, 1% precip, 1mph wind",
+    "injuries": [
+     "Karon Prunty (CB, Out)",
+     "Dametrious Crownover (OT, Out)",
+     "Eric Gregory (DT, Out)",
+     "Dylan Parham (G, Out)",
+     "Jelani Woods (TE, Out)",
+     "Trevin Wallace (LB, Out)"
+    ],
+    "n_inj": 12,
+    "poly_home": 0.565,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-ne-nyj-2026-12-27",
+    "poly_volume": 2167138.152564,
+    "kalshi_home": null,
+    "books_home": 0.5568,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": -133,
+      "ml_away": 112,
+      "spread_home": -2.5,
+      "total": 41.5
+     },
+     "FanDuel": {
+      "ml_home": -132,
+      "ml_away": 112,
+      "spread_home": -2.5,
+      "total": 40.5
+     },
+     "BetUS": {
+      "ml_home": -140,
+      "ml_away": 120,
+      "spread_home": -2.0,
+      "total": 41.0
+     },
+     "LowVig.ag": {
+      "ml_home": -143,
+      "ml_away": 123,
+      "spread_home": -2.5,
+      "total": 41.0
+     },
+     "BetOnline.ag": {
+      "ml_home": -143,
+      "ml_away": 123,
+      "spread_home": -2.5,
+      "total": 41.0
+     },
+     "BetRivers": {
+      "ml_home": -137,
+      "ml_away": 112,
+      "spread_home": -2.0,
+      "total": 41.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -134,
+      "ml_away": 114,
+      "spread_home": -2.5,
+      "total": 41.0
+     },
+     "BetMGM": {
+      "ml_home": -135,
+      "ml_away": 115,
+      "spread_home": -2.5,
+      "total": 41.0
+     },
+     "Bovada": {
+      "ml_home": -142,
+      "ml_away": 122,
+      "spread_home": -2.5,
+      "total": 41.5
+     }
+    },
+    "spread_home": -2.4,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 41.1,
+    "divs": {
+     "poly": 0.0082
+    },
+    "max_div": 0.0082,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "CAR",
+    "home": "PIT",
+    "date": "2026-12-27 18:00",
+    "date_iso": "2026-12-27T18:00Z",
+    "slug": "nfl-car-pit-20261227",
+    "venue": "Acrisure Stadium",
+    "status": "12/27 - 1:00 PM EST",
+    "context": "CAR 8-6 @ PIT 8-5-1 \u00b7 13 Q/D/Out inj: Ikem Ekwonu (OT, Out); Haynes King (QB, Out) \u00b7 47F, 6% precip, 4mph wind",
+    "injuries": [
+     "Ikem Ekwonu (OT, Out)",
+     "Haynes King (QB, Out)",
+     "Darren Waller (TE, Out)",
+     "Cooper Rush (QB, Out)",
+     "Kaden Wetjen (WR, Out)",
+     "Mason Rudolph (QB, Out)"
+    ],
+    "n_inj": 13,
+    "poly_home": 0.375,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-car-pit-2026-12-27",
+    "poly_volume": 725258.897571,
+    "kalshi_home": null,
+    "books_home": 0.3865,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": 152,
+      "ml_away": -181,
+      "spread_home": 3.0,
+      "total": 42.5
+     },
+     "BetUS": {
+      "ml_home": 150,
+      "ml_away": -175,
+      "spread_home": 3.0,
+      "total": 43.0
+     },
+     "FanDuel": {
+      "ml_home": 146,
+      "ml_away": -174,
+      "spread_home": 3.0,
+      "total": 42.5
+     },
+     "BetOnline.ag": {
+      "ml_home": 153,
+      "ml_away": -175,
+      "spread_home": 3.0,
+      "total": 43.0
+     },
+     "LowVig.ag": {
+      "ml_home": 153,
+      "ml_away": -175,
+      "spread_home": 3.0,
+      "total": 43.0
+     },
+     "BetRivers": {
+      "ml_home": 133,
+      "ml_away": -165,
+      "spread_home": 3.0,
+      "total": 41.5
+     },
+     "MyBookie.ag": {
+      "ml_home": 150,
+      "ml_away": -180,
+      "spread_home": 3.0,
+      "total": 42.5
+     },
+     "BetMGM": {
+      "ml_home": 145,
+      "ml_away": -175,
+      "spread_home": 3.0,
+      "total": 42.5
+     },
+     "Bovada": {
+      "ml_home": 160,
+      "ml_away": -185,
+      "spread_home": 3.0,
+      "total": 42.5
+     }
+    },
+    "spread_home": 3.0,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 42.6,
+    "divs": {
+     "poly": -0.0115
+    },
+    "max_div": 0.0115,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "CLE",
+    "home": "BAL",
+    "date": "2026-12-27 18:00",
+    "date_iso": "2026-12-27T18:00Z",
+    "slug": "nfl-cle-bal-20261227",
+    "venue": "M&T Bank Stadium",
+    "status": "12/27 - 1:00 PM EST",
+    "context": "CLE 8-6 @ BAL 4-9-1 \u00b7 15 Q/D/Out inj: Taylen Green (QB, Out); Isaiah Bond (WR, Out) \u00b7 58F, 0% precip, 10mph wind",
+    "injuries": [
+     "Taylen Green (QB, Out)",
+     "Isaiah Bond (WR, Out)",
+     "Justin Jefferson (LB, Out)",
+     "Keyon Martin (CB, Out)",
+     "Adam Randall (RB, Out)",
+     "Nate Wiggins (CB, Out)"
+    ],
+    "n_inj": 15,
+    "poly_home": 0.585,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-cle-bal-2026-12-27",
+    "poly_volume": 1462500.580087,
+    "kalshi_home": null,
+    "books_home": 0.5783,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": -148,
+      "ml_away": 125,
+      "spread_home": -3.0,
+      "total": 42.5
+     },
+     "BetUS": {
+      "ml_home": -150,
+      "ml_away": 129,
+      "spread_home": -3.0,
+      "total": 42.5
+     },
+     "FanDuel": {
+      "ml_home": -152,
+      "ml_away": 128,
+      "spread_home": -3.0,
+      "total": 42.5
+     },
+     "LowVig.ag": {
+      "ml_home": -148,
+      "ml_away": 128,
+      "spread_home": -3.0,
+      "total": 42.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -148,
+      "ml_away": 128,
+      "spread_home": -3.0,
+      "total": 42.5
+     },
+     "BetRivers": {
+      "ml_home": -165,
+      "ml_away": 133,
+      "spread_home": -3.0,
+      "total": 42.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -151,
+      "ml_away": 128,
+      "spread_home": -3.0,
+      "total": 42.5
+     },
+     "BetMGM": {
+      "ml_home": -145,
+      "ml_away": 125,
+      "spread_home": -3.0,
+      "total": 42.5
+     },
+     "Bovada": {
+      "ml_home": -150,
+      "ml_away": 130,
+      "spread_home": -3.0,
+      "total": 42.5
+     }
+    },
+    "spread_home": -3.0,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 42.5,
+    "divs": {
+     "poly": 0.0067
+    },
+    "max_div": 0.0067,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "TEN",
+    "home": "LV",
+    "date": "2026-12-27 21:05",
+    "date_iso": "2026-12-27T21:05Z",
+    "slug": "nfl-ten-lv-20261227",
+    "venue": "Allegiant Stadium",
+    "status": "12/27 - 4:05 PM EST",
+    "context": "TEN 3-11 @ LV 5-9 \u00b7 6 Q/D/Out inj: Truman Jones (DE, Out); John Franklin-Myers (DE, Out)",
+    "injuries": [
+     "Truman Jones (DE, Out)",
+     "John Franklin-Myers (DE, Out)",
+     "Carnell Tate (WR, Out)",
+     "Jeremy Chinn (S, Out)",
+     "Michael Mayer (TE, Out)"
+    ],
+    "n_inj": 6,
+    "poly_home": 0.595,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-ten-lv-2026-12-27",
+    "poly_volume": 67765.182677,
+    "kalshi_home": null,
+    "books_home": 0.5855,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": -159,
+      "ml_away": 134,
+      "spread_home": -3.0,
+      "total": 52.5
+     },
+     "BetUS": {
+      "ml_home": -155,
+      "ml_away": 134,
+      "spread_home": -3.0,
+      "total": 52.0
+     },
+     "FanDuel": {
+      "ml_home": -154,
+      "ml_away": 130,
+      "spread_home": -3.0,
+      "total": 51.5
+     },
+     "LowVig.ag": {
+      "ml_home": -155,
+      "ml_away": 135,
+      "spread_home": -3.0,
+      "total": 51.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -155,
+      "ml_away": 135,
+      "spread_home": -3.0,
+      "total": 51.5
+     },
+     "BetRivers": {
+      "ml_home": -148,
+      "ml_away": 120,
+      "spread_home": -2.5,
+      "total": 51.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -160,
+      "ml_away": 136,
+      "spread_home": -3.0,
+      "total": 52.0
+     },
+     "BetMGM": {
+      "ml_home": -155,
+      "ml_away": 130,
+      "spread_home": -3.0,
+      "total": 52.0
+     },
+     "Bovada": {
+      "ml_home": -160,
+      "ml_away": 135,
+      "spread_home": -3.0,
+      "total": 51.5
+     }
+    },
+    "spread_home": -2.9,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 51.8,
+    "divs": {
+     "poly": 0.0095
+    },
+    "max_div": 0.0095,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "SF",
+    "home": "KC",
+    "date": "2026-12-27 21:25",
+    "date_iso": "2026-12-27T21:25Z",
+    "slug": "nfl-sf-kc-20261227",
+    "venue": "Arrowhead Stadium",
+    "status": "12/27 - 4:25 PM EST",
+    "context": "SF 13-1 @ KC 9-5 \u00b7 9 Q/D/Out inj: Isaac Guerendo (RB, Out); Dominick Puni (G, Out) \u00b7 46F, 0% precip, 2mph wind",
+    "injuries": [
+     "Isaac Guerendo (RB, Out)",
+     "Dominick Puni (G, Out)",
+     "Deommodore Lenoir (CB, Out)",
+     "Omarr Norman-Lott (DT, Out)",
+     "Felix Anudike-Uzomah (DE, Out)"
+    ],
+    "n_inj": 9,
+    "poly_home": 0.425,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-sf-kc-2026-12-27",
+    "poly_volume": 961348.007886,
+    "kalshi_home": null,
+    "books_home": 0.4206,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": 121,
+      "ml_away": -143,
+      "spread_home": 2.5,
+      "total": 47.5
+     },
+     "BetUS": {
+      "ml_home": 125,
+      "ml_away": -145,
+      "spread_home": 2.0,
+      "total": 47.5
+     },
+     "FanDuel": {
+      "ml_home": 136,
+      "ml_away": -162,
+      "spread_home": 2.5,
+      "total": 47.5
+     },
+     "BetOnline.ag": {
+      "ml_home": 128,
+      "ml_away": -148,
+      "spread_home": 2.5,
+      "total": 47.5
+     },
+     "LowVig.ag": {
+      "ml_home": 128,
+      "ml_away": -148,
+      "spread_home": 2.5,
+      "total": 47.5
+     },
+     "BetRivers": {
+      "ml_home": 132,
+      "ml_away": -159,
+      "spread_home": 2.5,
+      "total": 47.5
+     },
+     "MyBookie.ag": {
+      "ml_home": 137,
+      "ml_away": -161,
+      "spread_home": 2.5,
+      "total": 47.5
+     },
+     "BetMGM": {
+      "ml_home": 125,
+      "ml_away": -145,
+      "spread_home": 2.5,
+      "total": 47.5
+     },
+     "Bovada": {
+      "ml_home": 130,
+      "ml_away": -150,
+      "spread_home": 2.5,
+      "total": 47.5
+     }
+    },
+    "spread_home": 2.4,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 47.5,
+    "divs": {
+     "poly": 0.0044
+    },
+    "max_div": 0.0044,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "JAX",
+    "home": "DAL",
+    "date": "2026-12-28 01:20",
+    "date_iso": "2026-12-28T01:20Z",
+    "slug": "nfl-jax-dal-20261228",
+    "venue": "AT&T Stadium",
+    "status": "12/27 - 8:20 PM EST",
+    "context": "JAX 10-4 @ DAL 5-9 \u00b7 5 Q/D/Out inj: LeQuint Allen Jr. (RB, Out)",
+    "injuries": [
+     "LeQuint Allen Jr. (RB, Out)"
+    ],
+    "n_inj": 5,
+    "poly_home": 0.375,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-jax-dal-2026-12-27",
+    "poly_volume": 132930.896353,
+    "kalshi_home": null,
+    "books_home": 0.3741,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": 150,
+      "ml_away": -179,
+      "spread_home": 3.0,
+      "total": 56.5
+     },
+     "FanDuel": {
+      "ml_home": 154,
+      "ml_away": -184,
+      "spread_home": 3.5,
+      "total": 55.5
+     },
+     "BetUS": {
+      "ml_home": 159,
+      "ml_away": -185,
+      "spread_home": 3.0,
+      "total": 56.5
+     },
+     "BetOnline.ag": {
+      "ml_home": 160,
+      "ml_away": -183,
+      "spread_home": 3.0,
+      "total": 56.5
+     },
+     "LowVig.ag": {
+      "ml_home": 160,
+      "ml_away": -183,
+      "spread_home": 3.0,
+      "total": 56.5
+     },
+     "BetRivers": {
+      "ml_home": 160,
+      "ml_away": -195,
+      "spread_home": 3.5,
+      "total": 56.0
+     },
+     "MyBookie.ag": {
+      "ml_home": 161,
+      "ml_away": -190,
+      "spread_home": 3.0,
+      "total": 55.5
+     },
+     "BetMGM": {
+      "ml_home": 155,
+      "ml_away": -190,
+      "spread_home": 3.5,
+      "total": 56.5
+     },
+     "Bovada": {
+      "ml_home": 158,
+      "ml_away": -183,
+      "spread_home": 3.0,
+      "total": 56.5
+     }
+    },
+    "spread_home": 3.2,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 56.2,
+    "divs": {
+     "poly": 0.0009
+    },
+    "max_div": 0.0009,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "NYG",
+    "home": "DET",
+    "date": "2026-12-29 01:15",
+    "date_iso": "2026-12-29T01:15Z",
+    "slug": "nfl-nyg-det-20261229",
+    "venue": "Ford Field",
+    "status": "12/28 - 8:15 PM EST",
+    "context": "NYG 8-5-1 @ DET 11-3 \u00b7 12 Q/D/Out inj: Jon Runyan (G, Out); Deonte Banks (CB, Out)",
+    "injuries": [
+     "Jon Runyan (G, Out)",
+     "Deonte Banks (CB, Out)",
+     "Paulson Adebo (CB, Out)",
+     "Giovanni Manu (OT, Out)",
+     "Blake Miller (OT, Out)"
+    ],
+    "n_inj": 12,
+    "poly_home": 0.715,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-nyg-det-2026-12-28",
+    "poly_volume": 18894.378127,
+    "kalshi_home": null,
+    "books_home": 0.707,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": -289,
+      "ml_away": 236,
+      "spread_home": -6.0,
+      "total": 50.5
+     },
+     "FanDuel": {
+      "ml_home": -295,
+      "ml_away": 240,
+      "spread_home": -5.5,
+      "total": 50.5
+     },
+     "BetUS": {
+      "ml_home": -260,
+      "ml_away": 218,
+      "spread_home": -6.0,
+      "total": 50.0
+     },
+     "BetOnline.ag": {
+      "ml_home": -275,
+      "ml_away": 226,
+      "spread_home": -6.0,
+      "total": 50.0
+     },
+     "LowVig.ag": {
+      "ml_home": -275,
+      "ml_away": 226,
+      "spread_home": -6.0,
+      "total": 50.0
+     },
+     "BetRivers": {
+      "ml_home": -286,
+      "ml_away": 230,
+      "spread_home": -6.0,
+      "total": 49.5
+     },
+     "BetMGM": {
+      "ml_home": -275,
+      "ml_away": 230,
+      "spread_home": -6.0,
+      "total": 50.0
+     },
+     "MyBookie.ag": {
+      "ml_home": -283,
+      "ml_away": 220,
+      "spread_home": -6.0,
+      "total": 50.0
+     },
+     "Bovada": {
+      "ml_home": -275,
+      "ml_away": 225,
+      "spread_home": -6.0,
+      "total": 50.0
+     }
+    },
+    "spread_home": -5.9,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 50.1,
+    "divs": {
+     "poly": 0.008
+    },
+    "max_div": 0.008,
+    "flagged": false
+   }
+  ],
+  "unmatched": [],
+  "odds_cached": false,
+  "n_games": 10
+ },
+ "nba": {
+  "rows": [
+   {
+    "league": "NBA",
+    "away": "OKC",
+    "home": "HOU",
+    "date": "2026-12-27 20:30",
+    "date_iso": "2026-12-27T20:30Z",
+    "slug": "nba-okc-hou-20261227",
+    "venue": "Toyota Center (Houston)",
+    "status": "12/27 - 3:30 PM EST",
+    "context": "OKC 17-14 @ HOU 22-8 \u00b7 9 Q/D/Out inj: Isaiah Hartenstein (C, Out); Jaylin Williams (F, Out)",
+    "injuries": [
+     "Isaiah Hartenstein (C, Out)",
+     "Jaylin Williams (F, Out)",
+     "Alex Caruso (G, Out)"
+    ],
+    "n_inj": 9,
+    "poly_home": 0.905,
+    "poly_url": "https://polymarket.us/sports/nba/nba-okc-hou-2026-12-27",
+    "poly_volume": 574165.360094,
+    "kalshi_home": null,
+    "books_home": 0.8964,
+    "n_books": 9,
+    "books": {
+     "FanDuel": {
+      "ml_home": -1350,
+      "ml_away": 810,
+      "spread_home": -17.5,
+      "total": 220.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -1325,
+      "ml_away": 807,
+      "spread_home": -17.0,
+      "total": 219.5
+     },
+     "LowVig.ag": {
+      "ml_home": -1294,
+      "ml_away": 838,
+      "spread_home": -17.0,
+      "total": 219.5
+     },
+     "DraftKings": {
+      "ml_home": -1320,
+      "ml_away": 800,
+      "spread_home": -17.5,
+      "total": 218.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -1442,
+      "ml_away": 810,
+      "spread_home": -17.0,
+      "total": 219.0
+     },
+     "BetRivers": {
+      "ml_home": -2000,
+      "ml_away": 950,
+      "spread_home": -17.5,
+      "total": 220.5
+     },
+     "BetMGM": {
+      "ml_home": -1400,
+      "ml_away": 950,
+      "spread_home": -16.5,
+      "total": 218.5
+     },
+     "Bovada": {
+      "ml_home": -1300,
+      "ml_away": 725,
+      "spread_home": -17.0,
+      "total": 219.0
+     },
+     "BetUS": {
+      "ml_home": -1250,
+      "ml_away": 800,
+      "spread_home": -17.0,
+      "total": 219.0
+     }
+    },
+    "spread_home": -17.1,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 219.3,
+    "divs": {
+     "poly": 0.0086
+    },
+    "max_div": 0.0086,
+    "flagged": false
+   },
+   {
+    "league": "NBA",
+    "away": "WSH",
+    "home": "CLE",
+    "date": "2026-12-27 23:00",
+    "date_iso": "2026-12-27T23:00Z",
+    "slug": "nba-wsh-cle-20261227",
+    "venue": "Rocket Arena",
+    "status": "12/27 - 6:00 PM EST",
+    "context": "WSH 12-20 @ CLE 14-17 \u00b7 6 Q/D/Out inj: Tristan Vukcevic (F, Out); Kyshawn George (F, Out)",
+    "injuries": [
+     "Tristan Vukcevic (F, Out)",
+     "Kyshawn George (F, Out)",
+     "Justin Champagnie (F, Out)",
+     "Jaylon Tyson (G, Out)",
+     "Nae'Qwan Tomlin (F, Out)"
+    ],
+    "n_inj": 6,
+    "poly_home": 0.775,
+    "poly_url": "https://polymarket.us/sports/nba/nba-was-cle-2026-12-27",
+    "poly_volume": 104684.800346,
+    "kalshi_home": null,
+    "books_home": 0.769,
+    "n_books": 9,
+    "books": {
+     "FanDuel": {
+      "ml_home": -375,
+      "ml_away": 300,
+      "spread_home": -10.5,
+      "total": 229.5
+     },
+     "LowVig.ag": {
+      "ml_home": -410,
+      "ml_away": 332,
+      "spread_home": -10.0,
+      "total": 228.5
+     },
+     "BetUS": {
+      "ml_home": -400,
+      "ml_away": 320,
+      "spread_home": -10.0,
+      "total": 229.0
+     },
+     "BetOnline.ag": {
+      "ml_home": -415,
+      "ml_away": 327,
+      "spread_home": -10.0,
+      "total": 228.5
+     },
+     "DraftKings": {
+      "ml_home": -397,
+      "ml_away": 313,
+      "spread_home": -9.5,
+      "total": 228.5
+     },
+     "BetRivers": {
+      "ml_home": -480,
+      "ml_away": 360,
+      "spread_home": -10.5,
+      "total": 229.5
+     },
+     "BetMGM": {
+      "ml_home": -375,
+      "ml_away": 300,
+      "spread_home": -9.5,
+      "total": 229.5
+     },
+     "Bovada": {
+      "ml_home": -390,
+      "ml_away": 295,
+      "spread_home": -10.0,
+      "total": 228.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -400,
+      "ml_away": 300,
+      "spread_home": -10.0,
+      "total": 229.0
+     }
+    },
+    "spread_home": -10.0,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 228.9,
+    "divs": {
+     "poly": 0.006
+    },
+    "max_div": 0.006,
+    "flagged": false
+   },
+   {
+    "league": "NBA",
+    "away": "CHA",
+    "home": "MIA",
+    "date": "2026-12-27 23:00",
+    "date_iso": "2026-12-27T23:00Z",
+    "slug": "nba-cha-mia-20261227",
+    "venue": "Kaseya Center",
+    "status": "12/27 - 6:00 PM EST",
+    "context": "CHA 12-18 @ MIA 20-11 \u00b7 2 Q/D/Out inj: Coby White (G, Out); Kon Knueppel (G, Out)",
+    "injuries": [
+     "Coby White (G, Out)",
+     "Kon Knueppel (G, Out)"
+    ],
+    "n_inj": 2,
+    "poly_home": 0.775,
+    "poly_url": "https://polymarket.us/sports/nba/nba-cha-mia-2026-12-27",
+    "poly_volume": 127988.182814,
+    "kalshi_home": null,
+    "books_home": 0.7623,
+    "n_books": 9,
+    "books": {
+     "FanDuel": {
+      "ml_home": -390,
+      "ml_away": 310,
+      "spread_home": -9.5,
+      "total": 216.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -380,
+      "ml_away": 303,
+      "spread_home": -9.5,
+      "total": 216.0
+     },
+     "LowVig.ag": {
+      "ml_home": -376,
+      "ml_away": 308,
+      "spread_home": -9.5,
+      "total": 216.0
+     },
+     "BetUS": {
+      "ml_home": -380,
+      "ml_away": 305,
+      "spread_home": -9.5,
+      "total": 216.0
+     },
+     "DraftKings": {
+      "ml_home": -393,
+      "ml_away": 310,
+      "spread_home": -9.5,
+      "total": 215.5
+     },
+     "BetRivers": {
+      "ml_home": -420,
+      "ml_away": 310,
+      "spread_home": -9.5,
+      "total": 216.5
+     },
+     "BetMGM": {
+      "ml_home": -375,
+      "ml_away": 300,
+      "spread_home": -9.5,
+      "total": 216.5
+     },
+     "Bovada": {
+      "ml_home": -390,
+      "ml_away": 295,
+      "spread_home": -9.5,
+      "total": 216.0
+     },
+     "MyBookie.ag": {
+      "ml_home": -391,
+      "ml_away": 290,
+      "spread_home": -9.5,
+      "total": 216.5
+     }
+    },
+    "spread_home": -9.5,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 216.2,
+    "divs": {
+     "poly": 0.0127
+    },
+    "max_div": 0.0127,
+    "flagged": false
+   },
+   {
+    "league": "NBA",
+    "away": "BKN",
+    "home": "NY",
+    "date": "2026-12-27 23:00",
+    "date_iso": "2026-12-27T23:00Z",
+    "slug": "nba-bkn-ny-20261227",
+    "venue": "Madison Square Garden",
+    "status": "12/27 - 6:00 PM EST",
+    "context": "BKN 12-19 @ NY 15-16 \u00b7 4 Q/D/Out inj: Nolan Traore (G, Out); Mohamed Diawara (F, Out)",
+    "injuries": [
+     "Nolan Traore (G, Out)",
+     "Mohamed Diawara (F, Out)",
+     "Landry Shamet (G, Out)",
+     "Miles McBride (G, Out)"
+    ],
+    "n_inj": 4,
+    "poly_home": 0.795,
+    "poly_url": "https://polymarket.us/sports/nba/nba-bkn-nyk-2026-12-27",
+    "poly_volume": 104859.598414,
+    "kalshi_home": null,
+    "books_home": 0.7911,
+    "n_books": 9,
+    "books": {
+     "FanDuel": {
+      "ml_home": -480,
+      "ml_away": 370,
+      "spread_home": -11.5,
+      "total": 212.5
+     },
+     "BetUS": {
+      "ml_home": -450,
+      "ml_away": 355,
+      "spread_home": -11.0,
+      "total": 212.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -450,
+      "ml_away": 350,
+      "spread_home": -11.0,
+      "total": 212.5
+     },
+     "LowVig.ag": {
+      "ml_home": -444,
+      "ml_away": 356,
+      "spread_home": -11.0,
+      "total": 212.5
+     },
+     "DraftKings": {
+      "ml_home": -441,
+      "ml_away": 343,
+      "spread_home": -10.5,
+      "total": 212.5
+     },
+     "BetRivers": {
+      "ml_home": -500,
+      "ml_away": 375,
+      "spread_home": -10.5,
+      "total": 212.5
+     },
+     "BetMGM": {
+      "ml_home": -450,
+      "ml_away": 360,
+      "spread_home": -10.5,
+      "total": 212.5
+     },
+     "Bovada": {
+      "ml_home": -480,
+      "ml_away": 350,
+      "spread_home": -11.0,
+      "total": 213.0
+     },
+     "MyBookie.ag": {
+      "ml_home": -526,
+      "ml_away": 380,
+      "spread_home": -11.5,
+      "total": 212.5
+     }
+    },
+    "spread_home": -10.9,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 212.6,
+    "divs": {
+     "poly": 0.0039
+    },
+    "max_div": 0.0039,
+    "flagged": false
+   },
+   {
+    "league": "NBA",
+    "away": "MIL",
+    "home": "ORL",
+    "date": "2026-12-27 23:00",
+    "date_iso": "2026-12-27T23:00Z",
+    "slug": "nba-mil-orl-20261227",
+    "venue": "Kia Center",
+    "status": "12/27 - 6:00 PM EST",
+    "context": "MIL 5-27 @ ORL 16-14 \u00b7 11 Q/D/Out inj: Kyle Kuzma (F, Out); Ousmane Dieng (F, Out)",
+    "injuries": [
+     "Kyle Kuzma (F, Out)",
+     "Ousmane Dieng (F, Out)",
+     "Jaime Jaquez Jr. (F, Out)",
+     "Jase Richardson (G, Out)",
+     "Franz Wagner (F, Out)",
+     "Paolo Banchero (F, Out)"
+    ],
+    "n_inj": 11,
+    "poly_home": 0.755,
+    "poly_url": "https://polymarket.us/sports/nba/nba-mil-orl-2026-12-27",
+    "poly_volume": 34270.800348,
+    "kalshi_home": null,
+    "books_home": 0.7449,
+    "n_books": 9,
+    "books": {
+     "FanDuel": {
+      "ml_home": -335,
+      "ml_away": 270,
+      "spread_home": -8.5,
+      "total": 220.5
+     },
+     "BetUS": {
+      "ml_home": -350,
+      "ml_away": 280,
+      "spread_home": -9.0,
+      "total": 221.0
+     },
+     "BetOnline.ag": {
+      "ml_home": -350,
+      "ml_away": 280,
+      "spread_home": -9.0,
+      "total": 221.0
+     },
+     "LowVig.ag": {
+      "ml_home": -345,
+      "ml_away": 285,
+      "spread_home": -9.0,
+      "total": 221.0
+     },
+     "BetRivers": {
+      "ml_home": -360,
+      "ml_away": 275,
+      "spread_home": -8.5,
+      "total": 222.5
+     },
+     "DraftKings": {
+      "ml_home": -352,
+      "ml_away": 281,
+      "spread_home": -9.5,
+      "total": 221.5
+     },
+     "BetMGM": {
+      "ml_home": -350,
+      "ml_away": 280,
+      "spread_home": -8.5,
+      "total": 221.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -340,
+      "ml_away": 265,
+      "spread_home": -9.0,
+      "total": 221.0
+     },
+     "Bovada": {
+      "ml_home": -340,
+      "ml_away": 270,
+      "spread_home": -9.0,
+      "total": 221.5
+     }
+    },
+    "spread_home": -8.9,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 221.3,
+    "divs": {
+     "poly": 0.0101
+    },
+    "max_div": 0.0101,
+    "flagged": false
+   },
+   {
+    "league": "NBA",
+    "away": "POR",
+    "home": "DET",
+    "date": "2026-12-28 00:00",
+    "date_iso": "2026-12-28T00:00Z",
+    "slug": "nba-por-det-20261228",
+    "venue": "Little Caesars Arena",
+    "status": "12/27 - 7:00 PM EST",
+    "context": "POR 17-14 @ DET 18-13 \u00b7 6 Q/D/Out inj: Damian Lillard (G, Out); Vit Krejci (G, Out)",
+    "injuries": [
+     "Damian Lillard (G, Out)",
+     "Vit Krejci (G, Out)",
+     "Shaedon Sharpe (G, Out)",
+     "Cade Cunningham (G, Out)",
+     "Jalen Duren (C, Out)",
+     "Taurean Prince (F, Out)"
+    ],
+    "n_inj": 6,
+    "poly_home": 0.555,
+    "poly_url": "https://polymarket.us/sports/nba/nba-por-det-2026-12-27",
+    "poly_volume": 39144.417203,
+    "kalshi_home": null,
+    "books_home": 0.5546,
+    "n_books": 9,
+    "books": {
+     "FanDuel": {
+      "ml_home": -138,
+      "ml_away": 118,
+      "spread_home": -2.5,
+      "total": 217.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -137,
+      "ml_away": 117,
+      "spread_home": -2.0,
+      "total": 218.0
+     },
+     "LowVig.ag": {
+      "ml_home": -135,
+      "ml_away": 119,
+      "spread_home": -2.0,
+      "total": 218.0
+     },
+     "BetUS": {
+      "ml_home": -135,
+      "ml_away": 115,
+      "spread_home": -2.0,
+      "total": 218.0
+     },
+     "DraftKings": {
+      "ml_home": -134,
+      "ml_away": 113,
+      "spread_home": -2.5,
+      "total": 218.5
+     },
+     "BetMGM": {
+      "ml_home": -140,
+      "ml_away": 115,
+      "spread_home": -2.5,
+      "total": 218.5
+     },
+     "Bovada": {
+      "ml_home": -135,
+      "ml_away": 115,
+      "spread_home": -2.5,
+      "total": 218.5
+     },
+     "BetRivers": {
+      "ml_home": -136,
+      "ml_away": 112,
+      "spread_home": -1.5,
+      "total": 217.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -142,
+      "ml_away": 116,
+      "spread_home": -2.5,
+      "total": 218.5
+     }
+    },
+    "spread_home": -2.2,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 218.1,
+    "divs": {
+     "poly": 0.0004
+    },
+    "max_div": 0.0004,
+    "flagged": false
+   },
+   {
+    "league": "NBA",
+    "away": "ATL",
+    "home": "SA",
+    "date": "2026-12-28 00:00",
+    "date_iso": "2026-12-28T00:00Z",
+    "slug": "nba-atl-sa-20261228",
+    "venue": "Frost Bank Center",
+    "status": "12/27 - 7:00 PM EST",
+    "context": "ATL 18-12 @ SA 27-6 \u00b7 9 Q/D/Out inj: Aaron Wiggins (G, Out); Mouhamed Gueye (F, Out)",
+    "injuries": [
+     "Aaron Wiggins (G, Out)",
+     "Mouhamed Gueye (F, Out)",
+     "CJ McCollum (G, Out)",
+     "Jayden Quaintance (F, Out)",
+     "De'Aaron Fox (G, Out)",
+     "Keldon Johnson (F, Out)"
+    ],
+    "n_inj": 9,
+    "poly_home": 0.665,
+    "poly_url": "https://polymarket.us/sports/nba/nba-atl-sas-2026-12-27",
+    "poly_volume": 41336.249301,
+    "kalshi_home": null,
+    "books_home": 0.6655,
+    "n_books": 9,
+    "books": {
+     "FanDuel": {
+      "ml_home": -225,
+      "ml_away": 188,
+      "spread_home": -5.5,
+      "total": 221.5
+     },
+     "LowVig.ag": {
+      "ml_home": -223,
+      "ml_away": 191,
+      "spread_home": -6.0,
+      "total": 221.0
+     },
+     "BetUS": {
+      "ml_home": -225,
+      "ml_away": 190,
+      "spread_home": -6.0,
+      "total": 221.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -225,
+      "ml_away": 189,
+      "spread_home": -6.0,
+      "total": 221.0
+     },
+     "DraftKings": {
+      "ml_home": -227,
+      "ml_away": 188,
+      "spread_home": -5.5,
+      "total": 221.5
+     },
+     "BetMGM": {
+      "ml_home": -225,
+      "ml_away": 185,
+      "spread_home": -5.5,
+      "total": 221.5
+     },
+     "Bovada": {
+      "ml_home": -220,
+      "ml_away": 180,
+      "spread_home": -5.5,
+      "total": 221.5
+     },
+     "BetRivers": {
+      "ml_home": -230,
+      "ml_away": 185,
+      "spread_home": -5.5,
+      "total": 221.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -236,
+      "ml_away": 187,
+      "spread_home": -6.0,
+      "total": 221.5
+     }
+    },
+    "spread_home": -5.7,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 221.4,
+    "divs": {
+     "poly": -0.0005
+    },
+    "max_div": 0.0005,
+    "flagged": false
+   },
+   {
+    "league": "NBA",
+    "away": "IND",
+    "home": "DEN",
+    "date": "2026-12-28 01:00",
+    "date_iso": "2026-12-28T01:00Z",
+    "slug": "nba-ind-den-20261228",
+    "venue": "Ball Arena",
+    "status": "12/27 - 8:00 PM EST",
+    "context": "IND 14-17 @ DEN 17-12 \u00b7 6 Q/D/Out inj: Tyrese Haliburton (G, Out); Quenton Jackson (G, Out)",
+    "injuries": [
+     "Tyrese Haliburton (G, Out)",
+     "Quenton Jackson (G, Out)",
+     "Ben Sheppard (G, Out)",
+     "Spencer Jones (F, Out)",
+     "Trevon Brazile (F, Out)",
+     "DeMar DeRozan (G, Out)"
+    ],
+    "n_inj": 6,
+    "poly_home": 0.785,
+    "poly_url": "https://polymarket.us/sports/nba/nba-ind-den-2026-12-27",
+    "poly_volume": 151386.817059,
+    "kalshi_home": null,
+    "books_home": 0.7822,
+    "n_books": 9,
+    "books": {
+     "FanDuel": {
+      "ml_home": -420,
+      "ml_away": 320,
+      "spread_home": -10.5,
+      "total": 232.5
+     },
+     "LowVig.ag": {
+      "ml_home": -435,
+      "ml_away": 350,
+      "spread_home": -10.5,
+      "total": 233.5
+     },
+     "BetUS": {
+      "ml_home": -415,
+      "ml_away": 330,
+      "spread_home": -11.0,
+      "total": 233.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -440,
+      "ml_away": 344,
+      "spread_home": -10.5,
+      "total": 233.5
+     },
+     "DraftKings": {
+      "ml_home": -440,
+      "ml_away": 342,
+      "spread_home": -10.5,
+      "total": 233.5
+     },
+     "BetMGM": {
+      "ml_home": -450,
+      "ml_away": 340,
+      "spread_home": -10.5,
+      "total": 233.5
+     },
+     "Bovada": {
+      "ml_home": -450,
+      "ml_away": 335,
+      "spread_home": -11.0,
+      "total": 234.0
+     },
+     "BetRivers": {
+      "ml_home": -500,
+      "ml_away": 375,
+      "spread_home": -10.5,
+      "total": 232.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -441,
+      "ml_away": 330,
+      "spread_home": -11.0,
+      "total": 233.5
+     }
+    },
+    "spread_home": -10.7,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 233.3,
+    "divs": {
+     "poly": 0.0028
+    },
+    "max_div": 0.0028,
+    "flagged": false
+   },
+   {
+    "league": "NBA",
+    "away": "MIN",
+    "home": "GS",
+    "date": "2026-12-28 01:30",
+    "date_iso": "2026-12-28T01:30Z",
+    "slug": "nba-min-gs-20261228",
+    "venue": "Chase Center",
+    "status": "12/27 - 8:30 PM EST",
+    "context": "MIN 21-11 @ GS 15-16 \u00b7 10 Q/D/Out inj: Terrence Shannon Jr. (G, Out); Bones Hyland (G, Out)",
+    "injuries": [
+     "Terrence Shannon Jr. (G, Out)",
+     "Bones Hyland (G, Out)",
+     "Donte DiVincenzo (G, Out)",
+     "De'Anthony Melton (G, Out)",
+     "Moses Moody (G, Out)",
+     "Jimmy Butler III (F, Out)"
+    ],
+    "n_inj": 10,
+    "poly_home": 0.485,
+    "poly_url": "https://polymarket.us/sports/nba/nba-min-gsw-2026-12-27",
+    "poly_volume": 135725.903465,
+    "kalshi_home": null,
+    "books_home": 0.4817,
+    "n_books": 9,
+    "books": {
+     "FanDuel": {
+      "ml_home": 100,
+      "ml_away": -118,
+      "spread_home": 1.5,
+      "total": 229.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -105,
+      "ml_away": -115,
+      "spread_home": 1.0,
+      "total": 230.0
+     },
+     "LowVig.ag": {
+      "ml_home": -103,
+      "ml_away": -113,
+      "spread_home": 1.0,
+      "total": 230.0
+     },
+     "BetRivers": {
+      "ml_home": 105,
+      "ml_away": -127,
+      "spread_home": 1.5,
+      "total": 230.5
+     },
+     "DraftKings": {
+      "ml_home": -103,
+      "ml_away": -115,
+      "spread_home": 1.5,
+      "total": 230.5
+     },
+     "BetUS": {
+      "ml_home": -105,
+      "ml_away": -115,
+      "spread_home": 1.5,
+      "total": 230.0
+     },
+     "BetMGM": {
+      "ml_home": 100,
+      "ml_away": -120,
+      "spread_home": 1.5,
+      "total": 229.5
+     },
+     "Bovada": {
+      "ml_home": 100,
+      "ml_away": -120,
+      "spread_home": 1.5,
+      "total": 230.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -101,
+      "ml_away": -121,
+      "spread_home": 1.5,
+      "total": 229.5
+     }
+    },
+    "spread_home": 1.4,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 230.0,
+    "divs": {
+     "poly": 0.0033
+    },
+    "max_div": 0.0033,
+    "flagged": false
+   },
+   {
+    "league": "NBA",
+    "away": "PHI",
+    "home": "LAC",
+    "date": "2026-12-28 02:00",
+    "date_iso": "2026-12-28T02:00Z",
+    "slug": "nba-phi-lac-20261228",
+    "venue": "Intuit Dome",
+    "status": "12/27 - 9:00 PM EST",
+    "context": "PHI 20-11 @ LAC 6-24 \u00b7 5 Q/D/Out inj: Joel Embiid (C, Out); Ariel Hukporti (C, Out)",
+    "injuries": [
+     "Joel Embiid (C, Out)",
+     "Ariel Hukporti (C, Out)",
+     "Isaiah Jackson (F, Out)",
+     "Bradley Beal (G, Out)",
+     "Jordan Miller (G, Out)"
+    ],
+    "n_inj": 5,
+    "poly_home": 0.225,
+    "poly_url": "https://polymarket.us/sports/nba/nba-phi-lac-2026-12-27",
+    "poly_volume": 53017.759029,
+    "kalshi_home": null,
+    "books_home": null,
+    "n_books": 0,
+    "books": {},
+    "spread_home": null,
+    "n_spread_books": 0,
+    "spread_flags": [],
+    "total": null,
+    "divs": {},
+    "max_div": 0,
+    "flagged": false
+   },
+   {
+    "league": "NBA",
+    "away": "MEM",
+    "home": "LAL",
+    "date": "2026-12-28 02:00",
+    "date_iso": "2026-12-28T02:00Z",
+    "slug": "nba-mem-lal-20261228",
+    "venue": "crypto.com Arena",
+    "status": "12/27 - 9:00 PM EST",
+    "context": "MEM 22-11 @ LAL 23-8 \u00b7 5 Q/D/Out inj: Quinten Post (C, Out); Karim Lopez (F, Out)",
+    "injuries": [
+     "Quinten Post (C, Out)",
+     "Karim Lopez (F, Out)",
+     "Ty Jerome (G, Out)"
+    ],
+    "n_inj": 5,
+    "poly_home": 0.545,
+    "poly_url": "https://polymarket.us/sports/nba/nba-mem-lal-2026-12-27",
+    "poly_volume": 37114.389968,
+    "kalshi_home": null,
+    "books_home": 0.5507,
+    "n_books": 9,
+    "books": {
+     "FanDuel": {
+      "ml_home": -130,
+      "ml_away": 110,
+      "spread_home": -2.5,
+      "total": 220.5
+     },
+     "DraftKings": {
+      "ml_home": -131,
+      "ml_away": 111,
+      "spread_home": -2.5,
+      "total": 221.5
+     },
+     "BetMGM": {
+      "ml_home": -135,
+      "ml_away": 115,
+      "spread_home": -2.5,
+      "total": 221.5
+     },
+     "Bovada": {
+      "ml_home": -135,
+      "ml_away": 115,
+      "spread_home": -2.5,
+      "total": 221.0
+     },
+     "LowVig.ag": {
+      "ml_home": -133,
+      "ml_away": 117,
+      "spread_home": -2.5,
+      "total": 221.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -135,
+      "ml_away": 115,
+      "spread_home": -2.5,
+      "total": 221.5
+     },
+     "BetRivers": {
+      "ml_home": -139,
+      "ml_away": 114,
+      "spread_home": -2.5,
+      "total": 220.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -137,
+      "ml_away": 112,
+      "spread_home": -2.5,
+      "total": 221.5
+     },
+     "BetUS": {
+      "ml_home": -135,
+      "ml_away": 115,
+      "spread_home": -2.5,
+      "total": 221.5
+     }
+    },
+    "spread_home": -2.5,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 221.2,
+    "divs": {
+     "poly": -0.0057
+    },
+    "max_div": 0.0057,
+    "flagged": false
+   }
+  ],
+  "unmatched": [
+   {
+    "game": "UTAH @ SAC",
+    "reason": "team not in table"
+   }
+  ],
+  "odds_cached": false,
+  "n_games": 12
+ },
+ "mlb": {
+  "rows": [],
+  "unmatched": [
+   {
+    "game": "CLE @ CIN",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "TOR @ PIT",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "PHI @ DET",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "ATL @ BAL",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "NYY @ TOR",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "MIA @ NYM",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "STL @ MIA",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "TEX @ KC",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "CHC @ ATH",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "ARI @ SF",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "CHW @ LAD",
+    "reason": "team not in table"
+   },
+   {
+    "game": "COL @ ARI",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "SD @ SEA",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "LAA @ MIL",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "WSH @ HOU",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "TB @ MIN",
+    "reason": "no market data from any source"
+   }
+  ],
+  "odds_cached": false,
+  "n_games": 16
+ }
+}
