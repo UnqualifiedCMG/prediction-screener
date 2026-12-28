@@ -1,0 +1,533 @@
+{
+ "nfl": {
+  "rows": [
+   {
+    "league": "NFL",
+    "away": "NYG",
+    "home": "DET",
+    "date": "2026-12-29 01:15",
+    "date_iso": "2026-12-29T01:15Z",
+    "slug": "nfl-nyg-det-20261229",
+    "venue": "Ford Field",
+    "status": "12/28 - 8:15 PM EST",
+    "context": "NYG 8-5-1 @ DET 11-3 \u00b7 13 Q/D/Out inj: Jon Runyan (G, Out); Deonte Banks (CB, Out)",
+    "injuries": [
+     "Jon Runyan (G, Out)",
+     "Deonte Banks (CB, Out)",
+     "Paulson Adebo (CB, Out)",
+     "Giovanni Manu (OT, Out)",
+     "Blake Miller (OT, Out)"
+    ],
+    "n_inj": 13,
+    "poly_home": 0.735,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-nyg-det-2026-12-28",
+    "poly_volume": 526141.617256,
+    "kalshi_home": null,
+    "books_home": 0.7361,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": -321,
+      "ml_away": 260,
+      "spread_home": -7.0,
+      "total": 50.5
+     },
+     "FanDuel": {
+      "ml_home": -335,
+      "ml_away": 270,
+      "spread_home": -7.0,
+      "total": 50.5
+     },
+     "BetUS": {
+      "ml_home": -325,
+      "ml_away": 265,
+      "spread_home": -7.0,
+      "total": 50.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -325,
+      "ml_away": 263,
+      "spread_home": -7.0,
+      "total": 50.5
+     },
+     "LowVig.ag": {
+      "ml_home": -325,
+      "ml_away": 263,
+      "spread_home": -7.0,
+      "total": 50.5
+     },
+     "BetRivers": {
+      "ml_home": -335,
+      "ml_away": 255,
+      "spread_home": -7.0,
+      "total": 50.5
+     },
+     "BetMGM": {
+      "ml_home": -350,
+      "ml_away": 280,
+      "spread_home": -7.0,
+      "total": 50.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -325,
+      "ml_away": 259,
+      "spread_home": -7.0,
+      "total": 50.5
+     },
+     "Bovada": {
+      "ml_home": -320,
+      "ml_away": 260,
+      "spread_home": -7.0,
+      "total": 50.5
+     }
+    },
+    "spread_home": -7.0,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 50.5,
+    "divs": {
+     "poly": -0.0011
+    },
+    "max_div": 0.0011,
+    "flagged": false
+   }
+  ],
+  "unmatched": [],
+  "odds_cached": false,
+  "n_games": 1
+ },
+ "nba": {
+  "rows": [
+   {
+    "league": "NBA",
+    "away": "NO",
+    "home": "TOR",
+    "date": "2026-12-29 00:30",
+    "date_iso": "2026-12-29T00:30Z",
+    "slug": "nba-no-tor-20261229",
+    "venue": "Scotiabank Arena",
+    "status": "12/28 - 7:30 PM EST",
+    "context": "NO 8-25 @ TOR 12-19 \u00b7 3 Q/D/Out inj: Scottie Barnes (F, Out); Trayce Jackson-Davis (F, Out)",
+    "injuries": [
+     "Scottie Barnes (F, Out)",
+     "Trayce Jackson-Davis (F, Out)",
+     "Kawhi Leonard (F, Out)"
+    ],
+    "n_inj": 3,
+    "poly_home": 0.625,
+    "poly_url": "https://polymarket.us/sports/nba/nba-nop-tor-2026-12-28",
+    "poly_volume": 289461.880621,
+    "kalshi_home": null,
+    "books_home": 0.6139,
+    "n_books": 9,
+    "books": {
+     "FanDuel": {
+      "ml_home": -180,
+      "ml_away": 152,
+      "spread_home": -4.5,
+      "total": 222.5
+     },
+     "LowVig.ag": {
+      "ml_home": -170,
+      "ml_away": 150,
+      "spread_home": -4.0,
+      "total": 222.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -170,
+      "ml_away": 149,
+      "spread_home": -4.0,
+      "total": 222.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -172,
+      "ml_away": 145,
+      "spread_home": -4.0,
+      "total": 223.0
+     },
+     "DraftKings": {
+      "ml_home": -179,
+      "ml_away": 150,
+      "spread_home": -4.5,
+      "total": 222.5
+     },
+     "BetRivers": {
+      "ml_home": -190,
+      "ml_away": 155,
+      "spread_home": -4.5,
+      "total": 223.5
+     },
+     "BetMGM": {
+      "ml_home": -175,
+      "ml_away": 150,
+      "spread_home": -4.5,
+      "total": 222.5
+     },
+     "Bovada": {
+      "ml_home": -175,
+      "ml_away": 150,
+      "spread_home": -4.5,
+      "total": 222.5
+     },
+     "BetUS": {
+      "ml_home": -170,
+      "ml_away": 146,
+      "spread_home": -4.0,
+      "total": 222.5
+     }
+    },
+    "spread_home": -4.3,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 222.7,
+    "divs": {
+     "poly": 0.0111
+    },
+    "max_div": 0.0111,
+    "flagged": false
+   },
+   {
+    "league": "NBA",
+    "away": "CLE",
+    "home": "BOS",
+    "date": "2026-12-29 01:00",
+    "date_iso": "2026-12-29T01:00Z",
+    "slug": "nba-cle-bos-20261229",
+    "venue": "TD Garden",
+    "status": "12/28 - 8:00 PM EST",
+    "context": "CLE 15-17 @ BOS 23-8 \u00b7 2 Q/D/Out inj: Jaylon Tyson (G, Out); Nae'Qwan Tomlin (F, Out)",
+    "injuries": [
+     "Jaylon Tyson (G, Out)",
+     "Nae'Qwan Tomlin (F, Out)"
+    ],
+    "n_inj": 2,
+    "poly_home": 0.765,
+    "poly_url": "https://polymarket.us/sports/nba/nba-cle-bos-2026-12-28",
+    "poly_volume": 172513.688249,
+    "kalshi_home": null,
+    "books_home": 0.7686,
+    "n_books": 9,
+    "books": {
+     "FanDuel": {
+      "ml_home": -390,
+      "ml_away": 310,
+      "spread_home": -9.5,
+      "total": 222.5
+     },
+     "DraftKings": {
+      "ml_home": -405,
+      "ml_away": 319,
+      "spread_home": -10.5,
+      "total": 221.5
+     },
+     "BetMGM": {
+      "ml_home": -400,
+      "ml_away": 310,
+      "spread_home": -10.5,
+      "total": 222.5
+     },
+     "LowVig.ag": {
+      "ml_home": -386,
+      "ml_away": 315,
+      "spread_home": -10.0,
+      "total": 222.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -390,
+      "ml_away": 310,
+      "spread_home": -10.0,
+      "total": 222.5
+     },
+     "BetRivers": {
+      "ml_home": -455,
+      "ml_away": 340,
+      "spread_home": -9.5,
+      "total": 223.5
+     },
+     "Bovada": {
+      "ml_home": -410,
+      "ml_away": 305,
+      "spread_home": -10.0,
+      "total": 223.0
+     },
+     "BetUS": {
+      "ml_home": -390,
+      "ml_away": 312,
+      "spread_home": -10.0,
+      "total": 222.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -403,
+      "ml_away": 313,
+      "spread_home": -10.0,
+      "total": 222.5
+     }
+    },
+    "spread_home": -10.0,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 222.6,
+    "divs": {
+     "poly": -0.0036
+    },
+    "max_div": 0.0036,
+    "flagged": false
+   },
+   {
+    "league": "NBA",
+    "away": "GS",
+    "home": "PHX",
+    "date": "2026-12-29 02:00",
+    "date_iso": "2026-12-29T02:00Z",
+    "slug": "nba-gs-phx-20261229",
+    "venue": "Mortgage Matchup Center",
+    "status": "12/28 - 9:00 PM EST",
+    "context": "GS 16-16 @ PHX 15-16 \u00b7 10 Q/D/Out inj: Draymond Green (F, Out); De'Anthony Melton (G, Out)",
+    "injuries": [
+     "Draymond Green (F, Out)",
+     "De'Anthony Melton (G, Out)",
+     "Al Horford (C, Out)",
+     "Dillon Brooks (F, Out)",
+     "Koa Peat (F, Out)",
+     "Mark Williams (C, Out)"
+    ],
+    "n_inj": 10,
+    "poly_home": 0.755,
+    "poly_url": "https://polymarket.us/sports/nba/nba-gsw-phx-2026-12-28",
+    "poly_volume": 356706.370366,
+    "kalshi_home": null,
+    "books_home": 0.7534,
+    "n_books": 9,
+    "books": {
+     "FanDuel": {
+      "ml_home": -375,
+      "ml_away": 300,
+      "spread_home": -9.5,
+      "total": 219.5
+     },
+     "DraftKings": {
+      "ml_home": -372,
+      "ml_away": 296,
+      "spread_home": -9.5,
+      "total": 219.5
+     },
+     "BetMGM": {
+      "ml_home": -350,
+      "ml_away": 280,
+      "spread_home": -9.5,
+      "total": 219.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -370,
+      "ml_away": 285,
+      "spread_home": -9.5,
+      "total": 219.5
+     },
+     "LowVig.ag": {
+      "ml_home": -356,
+      "ml_away": 293,
+      "spread_home": -9.5,
+      "total": 219.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -360,
+      "ml_away": 289,
+      "spread_home": -9.5,
+      "total": 219.5
+     },
+     "Bovada": {
+      "ml_home": -360,
+      "ml_away": 280,
+      "spread_home": -9.5,
+      "total": 220.0
+     },
+     "BetRivers": {
+      "ml_home": -385,
+      "ml_away": 290,
+      "spread_home": -8.5,
+      "total": 219.5
+     },
+     "BetUS": {
+      "ml_home": -360,
+      "ml_away": 290,
+      "spread_home": -9.5,
+      "total": 219.5
+     }
+    },
+    "spread_home": -9.4,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 219.6,
+    "divs": {
+     "poly": 0.0016
+    },
+    "max_div": 0.0016,
+    "flagged": false
+   },
+   {
+    "league": "NBA",
+    "away": "MIN",
+    "home": "DEN",
+    "date": "2026-12-29 03:30",
+    "date_iso": "2026-12-29T03:30Z",
+    "slug": "nba-min-den-20261229",
+    "venue": "Ball Arena",
+    "status": "12/28 - 10:30 PM EST",
+    "context": "MIN 21-12 @ DEN 18-12 \u00b7 8 Q/D/Out inj: Jonathan Kuminga (F, Out); Joan Beringer (F, Out)",
+    "injuries": [
+     "Jonathan Kuminga (F, Out)",
+     "Joan Beringer (F, Out)",
+     "Jaylen Clark (G, Out)",
+     "Trevon Brazile (F, Out)",
+     "Spencer Jones (F, Out)"
+    ],
+    "n_inj": 8,
+    "poly_home": 0.655,
+    "poly_url": "https://polymarket.us/sports/nba/nba-min-den-2026-12-28",
+    "poly_volume": 239534.157557,
+    "kalshi_home": null,
+    "books_home": 0.666,
+    "n_books": 9,
+    "books": {
+     "FanDuel": {
+      "ml_home": -235,
+      "ml_away": 194,
+      "spread_home": -5.5,
+      "total": 229.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -224,
+      "ml_away": 178,
+      "spread_home": -6.0,
+      "total": 229.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -221,
+      "ml_away": 187,
+      "spread_home": -6.0,
+      "total": 229.5
+     },
+     "LowVig.ag": {
+      "ml_home": -220,
+      "ml_away": 188,
+      "spread_home": -6.0,
+      "total": 229.5
+     },
+     "DraftKings": {
+      "ml_home": -228,
+      "ml_away": 189,
+      "spread_home": -6.5,
+      "total": 230.5
+     },
+     "BetMGM": {
+      "ml_home": -225,
+      "ml_away": 185,
+      "spread_home": -5.5,
+      "total": 230.5
+     },
+     "BetRivers": {
+      "ml_home": -240,
+      "ml_away": 190,
+      "spread_home": -6.5,
+      "total": 229.5
+     },
+     "Bovada": {
+      "ml_home": -225,
+      "ml_away": 185,
+      "spread_home": -6.0,
+      "total": 229.5
+     },
+     "BetUS": {
+      "ml_home": -225,
+      "ml_away": 190,
+      "spread_home": -6.0,
+      "total": 229.5
+     }
+    },
+    "spread_home": -6.0,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 229.7,
+    "divs": {
+     "poly": -0.011
+    },
+    "max_div": 0.011,
+    "flagged": false
+   }
+  ],
+  "unmatched": [],
+  "odds_cached": false,
+  "n_games": 4
+ },
+ "mlb": {
+  "rows": [],
+  "unmatched": [
+   {
+    "game": "CLE @ CIN",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "TOR @ PIT",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "PHI @ DET",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "ATL @ BAL",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "NYY @ TOR",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "MIA @ NYM",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "STL @ MIA",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "TEX @ KC",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "CHC @ ATH",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "ARI @ SF",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "CHW @ LAD",
+    "reason": "team not in table"
+   },
+   {
+    "game": "COL @ ARI",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "SD @ SEA",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "LAA @ MIL",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "WSH @ HOU",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "TB @ MIN",
+    "reason": "no market data from any source"
+   }
+  ],
+  "odds_cached": false,
+  "n_games": 16
+ }
+}
