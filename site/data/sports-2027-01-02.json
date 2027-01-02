@@ -1,0 +1,2232 @@
+{
+ "nfl": {
+  "rows": [
+   {
+    "league": "NFL",
+    "away": "WAS",
+    "home": "JAX",
+    "date": "2027-01-02 21:30",
+    "date_iso": "2027-01-02T21:30Z",
+    "slug": "nfl-was-jax-20270102",
+    "venue": "EverBank Stadium",
+    "status": "1/2 - 4:30 PM EST",
+    "context": "WAS 7-7-1 @ JAX 11-4 \u00b7 13 Q/D/Out inj: Treylon Burks (WR, Out); Quan Martin (S, Out) \u00b7 63F, 0% precip, 5mph wind",
+    "injuries": [
+     "Treylon Burks (WR, Out)",
+     "Quan Martin (S, Out)",
+     "Percy Butler (S, Out)",
+     "Wyatt Milum (G, Out)",
+     "Brian Thomas Jr. (WR, Out)"
+    ],
+    "n_inj": 13,
+    "poly_home": 0.725,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-was-jax-2027-01-02",
+    "poly_volume": 369950.801031,
+    "kalshi_home": null,
+    "books_home": 0.7264,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": -302,
+      "ml_away": 246,
+      "spread_home": -6.5,
+      "total": 42.5
+     },
+     "BetUS": {
+      "ml_home": -320,
+      "ml_away": 260,
+      "spread_home": -7.0,
+      "total": 43.0
+     },
+     "FanDuel": {
+      "ml_home": -300,
+      "ml_away": 245,
+      "spread_home": -6.5,
+      "total": 43.5
+     },
+     "LowVig.ag": {
+      "ml_home": -319,
+      "ml_away": 260,
+      "spread_home": -7.0,
+      "total": 43.0
+     },
+     "BetOnline.ag": {
+      "ml_home": -319,
+      "ml_away": 260,
+      "spread_home": -7.0,
+      "total": 43.0
+     },
+     "BetRivers": {
+      "ml_home": -335,
+      "ml_away": 250,
+      "spread_home": -7.0,
+      "total": 43.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -290,
+      "ml_away": 236,
+      "spread_home": -7.0,
+      "total": 43.0
+     },
+     "BetMGM": {
+      "ml_home": -300,
+      "ml_away": 250,
+      "spread_home": -6.5,
+      "total": 43.5
+     },
+     "Bovada": {
+      "ml_home": -310,
+      "ml_away": 255,
+      "spread_home": -6.5,
+      "total": 43.0
+     }
+    },
+    "spread_home": -6.8,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 43.1,
+    "divs": {
+     "poly": -0.0014
+    },
+    "max_div": 0.0014,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "KC",
+    "home": "LAC",
+    "date": "2027-01-03 01:00",
+    "date_iso": "2027-01-03T01:00Z",
+    "slug": "nfl-kc-lac-20270103",
+    "venue": "SoFi Stadium",
+    "status": "1/2 - 8:00 PM EST",
+    "context": "KC 10-5 @ LAC 3-12 \u00b7 10 Q/D/Out inj: Bryson Eason (DT, Out); Harrison Butker (PK, Out) \u00b7 50F, 0% precip, 8mph wind",
+    "injuries": [
+     "Bryson Eason (DT, Out)",
+     "Harrison Butker (PK, Out)",
+     "Xavier Worthy (WR, Out)",
+     "Isaiah World (OT, Out)",
+     "Daiyan Henley (LB, Out)"
+    ],
+    "n_inj": 10,
+    "poly_home": 0.225,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-kc-lac-2027-01-02",
+    "poly_volume": 169102.782992,
+    "kalshi_home": null,
+    "books_home": 0.2388,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": 304,
+      "ml_away": -383,
+      "spread_home": 7.0,
+      "total": 43.5
+     },
+     "BetUS": {
+      "ml_home": 290,
+      "ml_away": -360,
+      "spread_home": 7.0,
+      "total": 44.0
+     },
+     "FanDuel": {
+      "ml_home": 310,
+      "ml_away": -390,
+      "spread_home": 7.5,
+      "total": 44.5
+     },
+     "LowVig.ag": {
+      "ml_home": 307,
+      "ml_away": -386,
+      "spread_home": 7.0,
+      "total": 44.0
+     },
+     "BetOnline.ag": {
+      "ml_home": 307,
+      "ml_away": -386,
+      "spread_home": 7.5,
+      "total": 44.0
+     },
+     "BetRivers": {
+      "ml_home": 295,
+      "ml_away": -385,
+      "spread_home": 7.5,
+      "total": 43.5
+     },
+     "MyBookie.ag": {
+      "ml_home": 298,
+      "ml_away": -377,
+      "spread_home": 7.0,
+      "total": 44.0
+     },
+     "BetMGM": {
+      "ml_home": 300,
+      "ml_away": -375,
+      "spread_home": 7.0,
+      "total": 44.0
+     },
+     "Bovada": {
+      "ml_home": 310,
+      "ml_away": -400,
+      "spread_home": 7.0,
+      "total": 44.0
+     }
+    },
+    "spread_home": 7.2,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 43.9,
+    "divs": {
+     "poly": -0.0138
+    },
+    "max_div": 0.0138,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "NO",
+    "home": "ATL",
+    "date": "2027-01-03 18:00",
+    "date_iso": "2027-01-03T18:00Z",
+    "slug": "nfl-no-atl-20270103",
+    "venue": "Mercedes-Benz Stadium",
+    "status": "1/3 - 1:00 PM EST",
+    "context": "NO 5-10 @ ATL 4-11 \u00b7 4 Q/D/Out inj: Zach Harrison (DE, Out)",
+    "injuries": [
+     "Zach Harrison (DE, Out)"
+    ],
+    "n_inj": 4,
+    "poly_home": 0.455,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-no-atl-2027-01-03",
+    "poly_volume": 13779.224974,
+    "kalshi_home": null,
+    "books_home": 0.4504,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": 111,
+      "ml_away": -131,
+      "spread_home": 2.5,
+      "total": 45.5
+     },
+     "FanDuel": {
+      "ml_home": 114,
+      "ml_away": -134,
+      "spread_home": 2.5,
+      "total": 45.5
+     },
+     "BetUS": {
+      "ml_home": 115,
+      "ml_away": -135,
+      "spread_home": 1.0,
+      "total": 45.0
+     },
+     "LowVig.ag": {
+      "ml_home": 115,
+      "ml_away": -135,
+      "spread_home": 1.0,
+      "total": 45.0
+     },
+     "BetOnline.ag": {
+      "ml_home": 115,
+      "ml_away": -135,
+      "spread_home": 2.0,
+      "total": 45.0
+     },
+     "BetRivers": {
+      "ml_home": 115,
+      "ml_away": -139,
+      "spread_home": 2.5,
+      "total": 45.5
+     },
+     "MyBookie.ag": {
+      "ml_home": 111,
+      "ml_away": -135,
+      "spread_home": 2.0,
+      "total": 45.0
+     },
+     "BetMGM": {
+      "ml_home": 110,
+      "ml_away": -130,
+      "spread_home": 2.5,
+      "total": 45.0
+     },
+     "Bovada": {
+      "ml_home": 112,
+      "ml_away": -132,
+      "spread_home": 2.0,
+      "total": 45.5
+     }
+    },
+    "spread_home": 2.0,
+    "n_spread_books": 9,
+    "spread_flags": [
+     {
+      "book": "BetUS",
+      "point": 1.0,
+      "off": -1.0
+     },
+     {
+      "book": "LowVig.ag",
+      "point": 1.0,
+      "off": -1.0
+     }
+    ],
+    "total": 45.2,
+    "divs": {
+     "poly": 0.0046
+    },
+    "max_div": 0.0046,
+    "flagged": true
+   },
+   {
+    "league": "NFL",
+    "away": "IND",
+    "home": "CLE",
+    "date": "2027-01-03 18:00",
+    "date_iso": "2027-01-03T18:00Z",
+    "slug": "nfl-ind-cle-20270103",
+    "venue": "Huntington Bank Field",
+    "status": "1/3 - 1:00 PM EST",
+    "context": "IND 4-11 @ CLE 8-7 \u00b7 3 Q/D/Out inj: Tyson Campbell (CB, Out) \u00b7 41F, 0% precip, 6mph wind",
+    "injuries": [
+     "Tyson Campbell (CB, Out)"
+    ],
+    "n_inj": 3,
+    "poly_home": 0.725,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-ind-cle-2027-01-03",
+    "poly_volume": 64675.562343,
+    "kalshi_home": null,
+    "books_home": 0.7142,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": -297,
+      "ml_away": 242,
+      "spread_home": -6.5,
+      "total": 41.5
+     },
+     "FanDuel": {
+      "ml_home": -310,
+      "ml_away": 250,
+      "spread_home": -6.5,
+      "total": 41.5
+     },
+     "BetUS": {
+      "ml_home": -285,
+      "ml_away": 238,
+      "spread_home": -6.5,
+      "total": 42.0
+     },
+     "LowVig.ag": {
+      "ml_home": -285,
+      "ml_away": 234,
+      "spread_home": -6.5,
+      "total": 42.0
+     },
+     "BetOnline.ag": {
+      "ml_home": -285,
+      "ml_away": 234,
+      "spread_home": -6.5,
+      "total": 42.0
+     },
+     "BetRivers": {
+      "ml_home": -265,
+      "ml_away": 210,
+      "spread_home": -6.5,
+      "total": 41.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -300,
+      "ml_away": 234,
+      "spread_home": -6.5,
+      "total": 41.5
+     },
+     "BetMGM": {
+      "ml_home": -295,
+      "ml_away": 240,
+      "spread_home": -6.5,
+      "total": 42.0
+     },
+     "Bovada": {
+      "ml_home": -295,
+      "ml_away": 245,
+      "spread_home": -7.0,
+      "total": 41.5
+     }
+    },
+    "spread_home": -6.6,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 41.7,
+    "divs": {
+     "poly": 0.0108
+    },
+    "max_div": 0.0108,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "NYG",
+    "home": "DAL",
+    "date": "2027-01-03 18:00",
+    "date_iso": "2027-01-03T18:00Z",
+    "slug": "nfl-nyg-dal-20270103",
+    "venue": "AT&T Stadium",
+    "status": "1/3 - 1:00 PM EST",
+    "context": "NYG 8-6-1 @ DAL 5-10 \u00b7 9 Q/D/Out inj: Francis Mauigoa (OT, Out); Korie Black (CB, Out)",
+    "injuries": [
+     "Francis Mauigoa (OT, Out)",
+     "Korie Black (CB, Out)",
+     "Dawuane Smoot (LB, Doubtful)",
+     "Otito Ogbonnia (DT, Out)",
+     "CeeDee Lamb (WR, Doubtful)"
+    ],
+    "n_inj": 9,
+    "poly_home": 0.585,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-nyg-dal-2027-01-03",
+    "poly_volume": 111047.183793,
+    "kalshi_home": null,
+    "books_home": 0.583,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": -158,
+      "ml_away": 133,
+      "spread_home": -3.0,
+      "total": 53.5
+     },
+     "FanDuel": {
+      "ml_home": -154,
+      "ml_away": 130,
+      "spread_home": -2.5,
+      "total": 53.5
+     },
+     "BetUS": {
+      "ml_home": -150,
+      "ml_away": 129,
+      "spread_home": -3.0,
+      "total": 53.0
+     },
+     "BetOnline.ag": {
+      "ml_home": -150,
+      "ml_away": 130,
+      "spread_home": -3.0,
+      "total": 53.5
+     },
+     "LowVig.ag": {
+      "ml_home": -150,
+      "ml_away": 130,
+      "spread_home": -3.0,
+      "total": 53.5
+     },
+     "BetRivers": {
+      "ml_home": -159,
+      "ml_away": 128,
+      "spread_home": -3.0,
+      "total": 52.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -156,
+      "ml_away": 127,
+      "spread_home": -3.0,
+      "total": 53.5
+     },
+     "BetMGM": {
+      "ml_home": -155,
+      "ml_away": 130,
+      "spread_home": -3.0,
+      "total": 53.0
+     },
+     "Bovada": {
+      "ml_home": -160,
+      "ml_away": 135,
+      "spread_home": -3.0,
+      "total": 53.5
+     }
+    },
+    "spread_home": -2.9,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 53.3,
+    "divs": {
+     "poly": 0.002
+    },
+    "max_div": 0.002,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "PIT",
+    "home": "TEN",
+    "date": "2027-01-03 18:00",
+    "date_iso": "2027-01-03T18:00Z",
+    "slug": "nfl-pit-ten-20270103",
+    "venue": "Nissan Stadium",
+    "status": "1/3 - 1:00 PM EST",
+    "context": "PIT 8-6-1 @ TEN 3-12 \u00b7 8 Q/D/Out inj: Donte Kent (CB, Out); Mason Rudolph (QB, Out) \u00b7 55F, 0% precip, 9mph wind",
+    "injuries": [
+     "Donte Kent (CB, Out)",
+     "Mason Rudolph (QB, Out)",
+     "Cor'Dale Flott (CB, Out)",
+     "Carnell Tate (WR, Out)"
+    ],
+    "n_inj": 8,
+    "poly_home": 0.425,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-pit-ten-2027-01-03",
+    "poly_volume": 15567.473866,
+    "kalshi_home": null,
+    "books_home": 0.4267,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": 125,
+      "ml_away": -147,
+      "spread_home": 2.5,
+      "total": 38.5
+     },
+     "BetUS": {
+      "ml_home": 125,
+      "ml_away": -145,
+      "spread_home": 2.0,
+      "total": 38.0
+     },
+     "FanDuel": {
+      "ml_home": 130,
+      "ml_away": -154,
+      "spread_home": 2.5,
+      "total": 38.5
+     },
+     "BetOnline.ag": {
+      "ml_home": 125,
+      "ml_away": -145,
+      "spread_home": 2.5,
+      "total": 38.0
+     },
+     "LowVig.ag": {
+      "ml_home": 125,
+      "ml_away": -145,
+      "spread_home": 2.5,
+      "total": 38.0
+     },
+     "BetRivers": {
+      "ml_home": 123,
+      "ml_away": -152,
+      "spread_home": 2.5,
+      "total": 39.5
+     },
+     "MyBookie.ag": {
+      "ml_home": 123,
+      "ml_away": -150,
+      "spread_home": 2.5,
+      "total": 38.0
+     },
+     "BetMGM": {
+      "ml_home": 125,
+      "ml_away": -150,
+      "spread_home": 2.5,
+      "total": 38.0
+     },
+     "Bovada": {
+      "ml_home": 125,
+      "ml_away": -145,
+      "spread_home": 2.5,
+      "total": 38.0
+     }
+    },
+    "spread_home": 2.4,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 38.3,
+    "divs": {
+     "poly": -0.0017
+    },
+    "max_div": 0.0017,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "BUF",
+    "home": "MIA",
+    "date": "2027-01-03 18:00",
+    "date_iso": "2027-01-03T18:00Z",
+    "slug": "nfl-buf-mia-20270103",
+    "venue": "Hard Rock Stadium",
+    "status": "1/3 - 1:00 PM EST",
+    "context": "BUF 13-2 @ MIA 1-14 \u00b7 9 Q/D/Out inj: Keleki Latu (TE, Out); Dawson Knox (TE, Out)",
+    "injuries": [
+     "Keleki Latu (TE, Out)",
+     "Dawson Knox (TE, Out)",
+     "DJ Moore (WR, Out)",
+     "Jarrett Kingston (OT, Out)",
+     "Michael Taaffe (S, Doubtful)"
+    ],
+    "n_inj": 9,
+    "poly_home": 0.085,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-buf-mia-2027-01-03",
+    "poly_volume": 51682.893814,
+    "kalshi_home": null,
+    "books_home": 0.0998,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": 910,
+      "ml_away": -1600,
+      "spread_home": 15.5,
+      "total": 44.5
+     },
+     "FanDuel": {
+      "ml_home": 1040,
+      "ml_away": -2000,
+      "spread_home": 16.5,
+      "total": 44.5
+     },
+     "BetUS": {
+      "ml_home": 850,
+      "ml_away": -1500,
+      "spread_home": 16.0,
+      "total": 44.0
+     },
+     "LowVig.ag": {
+      "ml_home": 874,
+      "ml_away": -1500,
+      "spread_home": 16.0,
+      "total": 44.0
+     },
+     "BetOnline.ag": {
+      "ml_home": 874,
+      "ml_away": -1500,
+      "spread_home": 16.0,
+      "total": 44.0
+     },
+     "BetRivers": {
+      "ml_home": 700,
+      "ml_away": -1250,
+      "spread_home": 17.0,
+      "total": 44.5
+     },
+     "MyBookie.ag": {
+      "ml_home": 870,
+      "ml_away": -1683,
+      "spread_home": 16.0,
+      "total": 44.0
+     },
+     "BetMGM": {
+      "ml_home": 900,
+      "ml_away": -1400,
+      "spread_home": 16.0,
+      "total": 44.5
+     },
+     "Bovada": {
+      "ml_home": 800,
+      "ml_away": -1400,
+      "spread_home": 16.0,
+      "total": 44.5
+     }
+    },
+    "spread_home": 16.1,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 44.3,
+    "divs": {
+     "poly": -0.0148
+    },
+    "max_div": 0.0148,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "MIN",
+    "home": "NYJ",
+    "date": "2027-01-03 18:00",
+    "date_iso": "2027-01-03T18:00Z",
+    "slug": "nfl-min-nyj-20270103",
+    "venue": "MetLife Stadium",
+    "status": "1/3 - 1:00 PM EST",
+    "context": "MIN 10-5 @ NYJ 6-9 \u00b7 7 Q/D/Out inj: Kyle Van Noy (LB, Out) \u00b7 37F, 0% precip, 12mph wind",
+    "injuries": [
+     "Kyle Van Noy (LB, Out)"
+    ],
+    "n_inj": 7,
+    "poly_home": 0.345,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-min-nyj-2027-01-03",
+    "poly_volume": 48926.149865,
+    "kalshi_home": null,
+    "books_home": 0.3643,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": 164,
+      "ml_away": -196,
+      "spread_home": 3.5,
+      "total": 38.5
+     },
+     "FanDuel": {
+      "ml_home": 166,
+      "ml_away": -198,
+      "spread_home": 3.5,
+      "total": 38.5
+     },
+     "BetUS": {
+      "ml_home": 167,
+      "ml_away": -195,
+      "spread_home": 3.5,
+      "total": 38.5
+     },
+     "BetOnline.ag": {
+      "ml_home": 168,
+      "ml_away": -193,
+      "spread_home": 3.5,
+      "total": 38.5
+     },
+     "LowVig.ag": {
+      "ml_home": 168,
+      "ml_away": -193,
+      "spread_home": 3.5,
+      "total": 38.5
+     },
+     "BetRivers": {
+      "ml_home": 150,
+      "ml_away": -186,
+      "spread_home": 3.5,
+      "total": 37.5
+     },
+     "MyBookie.ag": {
+      "ml_home": 161,
+      "ml_away": -200,
+      "spread_home": 3.5,
+      "total": 38.0
+     },
+     "BetMGM": {
+      "ml_home": 165,
+      "ml_away": -200,
+      "spread_home": 3.5,
+      "total": 38.5
+     },
+     "Bovada": {
+      "ml_home": 167,
+      "ml_away": -195,
+      "spread_home": 3.5,
+      "total": 38.0
+     }
+    },
+    "spread_home": 3.5,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 38.3,
+    "divs": {
+     "poly": -0.0193
+    },
+    "max_div": 0.0193,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "LAR",
+    "home": "TB",
+    "date": "2027-01-03 18:00",
+    "date_iso": "2027-01-03T18:00Z",
+    "slug": "nfl-lar-tb-20270103",
+    "venue": "Raymond James Stadium",
+    "status": "1/3 - 1:00 PM EST",
+    "context": "LAR 8-7 @ TB 6-9 \u00b7 8 Q/D/Out inj: Omar Speights (LB, Out); Myles Garrett (DE, Out) \u00b7 68F, 0% precip, 6mph wind",
+    "injuries": [
+     "Omar Speights (LB, Out)",
+     "Myles Garrett (DE, Out)",
+     "Graham Barton (C, Out)",
+     "Jacob Parrish (CB, Out)",
+     "Bucky Irving (RB, Out)"
+    ],
+    "n_inj": 8,
+    "poly_home": 0.355,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-la-tb-2027-01-03",
+    "poly_volume": 27499.379171,
+    "kalshi_home": null,
+    "books_home": 0.3601,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": 157,
+      "ml_away": -188,
+      "spread_home": 3.5,
+      "total": 40.5
+     },
+     "FanDuel": {
+      "ml_home": 166,
+      "ml_away": -198,
+      "spread_home": 3.5,
+      "total": 40.5
+     },
+     "BetUS": {
+      "ml_home": 170,
+      "ml_away": -200,
+      "spread_home": 3.5,
+      "total": 40.0
+     },
+     "BetOnline.ag": {
+      "ml_home": 175,
+      "ml_away": -202,
+      "spread_home": 4.5,
+      "total": 40.5
+     },
+     "LowVig.ag": {
+      "ml_home": 175,
+      "ml_away": -202,
+      "spread_home": 4.5,
+      "total": 40.5
+     },
+     "BetRivers": {
+      "ml_home": 163,
+      "ml_away": -200,
+      "spread_home": 4.0,
+      "total": 39.5
+     },
+     "MyBookie.ag": {
+      "ml_home": 163,
+      "ml_away": -202,
+      "spread_home": 4.0,
+      "total": 40.0
+     },
+     "BetMGM": {
+      "ml_home": 165,
+      "ml_away": -200,
+      "spread_home": 4.0,
+      "total": 40.0
+     },
+     "Bovada": {
+      "ml_home": 170,
+      "ml_away": -200,
+      "spread_home": 3.5,
+      "total": 40.0
+     }
+    },
+    "spread_home": 3.9,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 40.2,
+    "divs": {
+     "poly": -0.0051
+    },
+    "max_div": 0.0051,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "SEA",
+    "home": "CAR",
+    "date": "2027-01-03 18:00",
+    "date_iso": "2027-01-03T18:00Z",
+    "slug": "nfl-sea-car-20270103",
+    "venue": "Bank of America Stadium",
+    "status": "1/3 - 1:00 PM EST",
+    "context": "SEA 10-5 @ CAR 9-6 \u00b7 7 Q/D/Out inj: DeMarcus Lawrence (LB, Out); Josh Jobe (CB, Out) \u00b7 45F, 0% precip, 7mph wind",
+    "injuries": [
+     "DeMarcus Lawrence (LB, Out)",
+     "Josh Jobe (CB, Out)",
+     "Torricelli Simpkins III (G, Out)",
+     "Damien Lewis (G, Out)",
+     "Darren Waller (TE, Out)"
+    ],
+    "n_inj": 7,
+    "poly_home": 0.34,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-sea-car-2027-01-03",
+    "poly_volume": 62526.978678,
+    "kalshi_home": null,
+    "books_home": 0.3552,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": 166,
+      "ml_away": -198,
+      "spread_home": 3.5,
+      "total": 45.5
+     },
+     "BetUS": {
+      "ml_home": 170,
+      "ml_away": -200,
+      "spread_home": 4.0,
+      "total": 45.5
+     },
+     "FanDuel": {
+      "ml_home": 176,
+      "ml_away": -210,
+      "spread_home": 3.5,
+      "total": 45.5
+     },
+     "LowVig.ag": {
+      "ml_home": 175,
+      "ml_away": -202,
+      "spread_home": 4.0,
+      "total": 45.0
+     },
+     "BetOnline.ag": {
+      "ml_home": 175,
+      "ml_away": -202,
+      "spread_home": 4.0,
+      "total": 45.0
+     },
+     "BetRivers": {
+      "ml_home": 160,
+      "ml_away": -200,
+      "spread_home": 3.5,
+      "total": 45.5
+     },
+     "MyBookie.ag": {
+      "ml_home": 167,
+      "ml_away": -208,
+      "spread_home": 4.0,
+      "total": 45.5
+     },
+     "BetMGM": {
+      "ml_home": 170,
+      "ml_away": -210,
+      "spread_home": 4.0,
+      "total": 45.5
+     },
+     "Bovada": {
+      "ml_home": 175,
+      "ml_away": -210,
+      "spread_home": 4.0,
+      "total": 45.5
+     }
+    },
+    "spread_home": 3.8,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 45.4,
+    "divs": {
+     "poly": -0.0152
+    },
+    "max_div": 0.0152,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "LV",
+    "home": "ARI",
+    "date": "2027-01-03 21:05",
+    "date_iso": "2027-01-03T21:05Z",
+    "slug": "nfl-lv-ari-20270103",
+    "venue": "State Farm Stadium",
+    "status": "1/3 - 4:05 PM EST",
+    "context": "LV 6-9 @ ARI 4-11 \u00b7 12 Q/D/Out inj: Dont'e Thornton Jr. (WR, Out); Mike Washington Jr. (RB, Out)",
+    "injuries": [
+     "Dont'e Thornton Jr. (WR, Out)",
+     "Mike Washington Jr. (RB, Out)",
+     "Ian Thomas (TE, Out)",
+     "Jedrick Wills Jr. (OT, Out)",
+     "Denzel Burke (CB, Out)",
+     "Kedon Slovis (QB, Out)"
+    ],
+    "n_inj": 12,
+    "poly_home": 0.315,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-lv-ari-2027-01-03",
+    "poly_volume": 19919.5184,
+    "kalshi_home": null,
+    "books_home": 0.3172,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": 196,
+      "ml_away": -236,
+      "spread_home": 4.5,
+      "total": 45.5
+     },
+     "BetUS": {
+      "ml_home": 203,
+      "ml_away": -240,
+      "spread_home": 4.5,
+      "total": 46.0
+     },
+     "FanDuel": {
+      "ml_home": 210,
+      "ml_away": -255,
+      "spread_home": 4.5,
+      "total": 45.5
+     },
+     "LowVig.ag": {
+      "ml_home": 215,
+      "ml_away": -260,
+      "spread_home": 5.0,
+      "total": 46.0
+     },
+     "BetOnline.ag": {
+      "ml_home": 215,
+      "ml_away": -260,
+      "spread_home": 5.0,
+      "total": 46.0
+     },
+     "BetRivers": {
+      "ml_home": 195,
+      "ml_away": -245,
+      "spread_home": 5.0,
+      "total": 45.5
+     },
+     "MyBookie.ag": {
+      "ml_home": 185,
+      "ml_away": -232,
+      "spread_home": 4.5,
+      "total": 46.0
+     },
+     "BetMGM": {
+      "ml_home": 200,
+      "ml_away": -235,
+      "spread_home": 5.0,
+      "total": 46.0
+     },
+     "Bovada": {
+      "ml_home": 210,
+      "ml_away": -250,
+      "spread_home": 5.0,
+      "total": 46.0
+     }
+    },
+    "spread_home": 4.8,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 45.8,
+    "divs": {
+     "poly": -0.0022
+    },
+    "max_div": 0.0022,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "DET",
+    "home": "CHI",
+    "date": "2027-01-03 21:25",
+    "date_iso": "2027-01-03T21:25Z",
+    "slug": "nfl-det-chi-20270103",
+    "venue": "Soldier Field",
+    "status": "1/3 - 4:25 PM EST",
+    "context": "DET 12-3 @ CHI 12-3 \u00b7 14 Q/D/Out inj: Giovanni Manu (OT, Out); Kelvin Beachum (OT, Out)",
+    "injuries": [
+     "Giovanni Manu (OT, Out)",
+     "Kelvin Beachum (OT, Out)",
+     "Kerby Joseph (S, Out)",
+     "Buddy Johnson (LB, Out)",
+     "Kyler Gordon (CB, Out)",
+     "Sam Roush (TE, Out)"
+    ],
+    "n_inj": 14,
+    "poly_home": 0.685,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-det-chi-2027-01-03",
+    "poly_volume": 116907.812476,
+    "kalshi_home": null,
+    "books_home": 0.6869,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": -242,
+      "ml_away": 200,
+      "spread_home": -6.0,
+      "total": 48.5
+     },
+     "FanDuel": {
+      "ml_home": -260,
+      "ml_away": 215,
+      "spread_home": -5.5,
+      "total": 49.5
+     },
+     "BetUS": {
+      "ml_home": -250,
+      "ml_away": 210,
+      "spread_home": -6.0,
+      "total": 49.0
+     },
+     "LowVig.ag": {
+      "ml_home": -255,
+      "ml_away": 211,
+      "spread_home": -6.0,
+      "total": 49.0
+     },
+     "BetOnline.ag": {
+      "ml_home": -255,
+      "ml_away": 211,
+      "spread_home": -6.0,
+      "total": 49.0
+     },
+     "BetRivers": {
+      "ml_home": -265,
+      "ml_away": 200,
+      "spread_home": -5.5,
+      "total": 48.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -258,
+      "ml_away": 203,
+      "spread_home": -5.5,
+      "total": 49.5
+     },
+     "BetMGM": {
+      "ml_home": -250,
+      "ml_away": 200,
+      "spread_home": -5.5,
+      "total": 48.5
+     },
+     "Bovada": {
+      "ml_home": -245,
+      "ml_away": 205,
+      "spread_home": -5.5,
+      "total": 48.5
+     }
+    },
+    "spread_home": -5.7,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 48.9,
+    "divs": {
+     "poly": -0.0019
+    },
+    "max_div": 0.0019,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "PHI",
+    "home": "SF",
+    "date": "2027-01-03 21:25",
+    "date_iso": "2027-01-03T21:25Z",
+    "slug": "nfl-phi-sf-20270103",
+    "venue": "Levi's Stadium",
+    "status": "1/3 - 4:25 PM EST",
+    "context": "PHI 4-11 @ SF 13-2 \u00b7 17 Q/D/Out inj: Kenny Moore II (CB, Out); Quinyon Mitchell (CB, Out) \u00b7 51F, 48% precip, 7mph wind",
+    "injuries": [
+     "Kenny Moore II (CB, Out)",
+     "Quinyon Mitchell (CB, Out)",
+     "Jalen Carter (DT, Doubtful)",
+     "Dominick Puni (G, Out)",
+     "Mykel Williams (DE, Out)",
+     "Isaac Guerendo (RB, Out)"
+    ],
+    "n_inj": 17,
+    "poly_home": 0.925,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-phi-sf-2027-01-03",
+    "poly_volume": 68770.304576,
+    "kalshi_home": null,
+    "books_home": 0.9052,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": -1400,
+      "ml_away": 830,
+      "spread_home": -15.5,
+      "total": 37.5
+     },
+     "BetUS": {
+      "ml_home": -1700,
+      "ml_away": 950,
+      "spread_home": -16.0,
+      "total": 37.5
+     },
+     "FanDuel": {
+      "ml_home": -2000,
+      "ml_away": 1040,
+      "spread_home": -16.5,
+      "total": 37.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -1700,
+      "ml_away": 945,
+      "spread_home": -16.0,
+      "total": 38.0
+     },
+     "LowVig.ag": {
+      "ml_home": -1700,
+      "ml_away": 945,
+      "spread_home": -16.0,
+      "total": 38.0
+     },
+     "BetRivers": {
+      "ml_home": -1430,
+      "ml_away": 750,
+      "spread_home": -16.5,
+      "total": 37.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -1887,
+      "ml_away": 910,
+      "spread_home": -16.0,
+      "total": 37.5
+     },
+     "BetMGM": {
+      "ml_home": -1600,
+      "ml_away": 1000,
+      "spread_home": -16.0,
+      "total": 37.5
+     },
+     "Bovada": {
+      "ml_home": -1600,
+      "ml_away": 900,
+      "spread_home": -15.5,
+      "total": 37.5
+     }
+    },
+    "spread_home": -16.0,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 37.6,
+    "divs": {
+     "poly": 0.0198
+    },
+    "max_div": 0.0198,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "DEN",
+    "home": "NE",
+    "date": "2027-01-04 01:20",
+    "date_iso": "2027-01-04T01:20Z",
+    "slug": "nfl-den-ne-20270104",
+    "venue": "Gillette Stadium",
+    "status": "1/3 - 8:20 PM EST",
+    "context": "DEN 11-4 @ NE 8-7 \u00b7 13 Q/D/Out inj: Nick Gargiulo (G, Out); Alex Singleton (LB, Out) \u00b7 31F, 0% precip, 10mph wind",
+    "injuries": [
+     "Nick Gargiulo (G, Out)",
+     "Alex Singleton (LB, Out)",
+     "Darius Muasau (LB, Out)",
+     "Eric Gregory (DT, Out)",
+     "Drake Maye (QB, Out)"
+    ],
+    "n_inj": 13,
+    "poly_home": 0.425,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-den-ne-2027-01-03",
+    "poly_volume": 14232.84268,
+    "kalshi_home": null,
+    "books_home": 0.4294,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": 125,
+      "ml_away": -148,
+      "spread_home": 2.5,
+      "total": 38.5
+     },
+     "FanDuel": {
+      "ml_home": 124,
+      "ml_away": -146,
+      "spread_home": 2.5,
+      "total": 38.5
+     },
+     "BetUS": {
+      "ml_home": 125,
+      "ml_away": -145,
+      "spread_home": 2.0,
+      "total": 38.5
+     },
+     "BetOnline.ag": {
+      "ml_home": 125,
+      "ml_away": -145,
+      "spread_home": 2.5,
+      "total": 38.5
+     },
+     "LowVig.ag": {
+      "ml_home": 125,
+      "ml_away": -145,
+      "spread_home": 2.5,
+      "total": 38.5
+     },
+     "BetRivers": {
+      "ml_home": 125,
+      "ml_away": -155,
+      "spread_home": 2.5,
+      "total": 38.5
+     },
+     "MyBookie.ag": {
+      "ml_home": 121,
+      "ml_away": -149,
+      "spread_home": 2.5,
+      "total": 39.0
+     },
+     "BetMGM": {
+      "ml_home": 120,
+      "ml_away": -145,
+      "spread_home": 2.5,
+      "total": 39.0
+     },
+     "Bovada": {
+      "ml_home": 122,
+      "ml_away": -142,
+      "spread_home": 2.5,
+      "total": 38.5
+     }
+    },
+    "spread_home": 2.4,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 38.6,
+    "divs": {
+     "poly": -0.0044
+    },
+    "max_div": 0.0044,
+    "flagged": false
+   },
+   {
+    "league": "NFL",
+    "away": "HOU",
+    "home": "GB",
+    "date": "2027-01-05 01:15",
+    "date_iso": "2027-01-05T01:15Z",
+    "slug": "nfl-hou-gb-20270105",
+    "venue": "Lambeau Field",
+    "status": "1/4 - 8:15 PM EST",
+    "context": "HOU 6-9 @ GB 8-7 \u00b7 12 Q/D/Out inj:  \u00b7 42F, 3% precip, 14mph wind",
+    "injuries": [],
+    "n_inj": 12,
+    "poly_home": 0.635,
+    "poly_url": "https://polymarket.us/sports/nfl/nfl-hou-gb-2027-01-04",
+    "poly_volume": 8340.849409,
+    "kalshi_home": null,
+    "books_home": 0.6232,
+    "n_books": 9,
+    "books": {
+     "DraftKings": {
+      "ml_home": -175,
+      "ml_away": 147,
+      "spread_home": -3.5,
+      "total": 41.5
+     },
+     "FanDuel": {
+      "ml_home": -186,
+      "ml_away": 156,
+      "spread_home": -3.5,
+      "total": 41.5
+     },
+     "BetUS": {
+      "ml_home": -185,
+      "ml_away": 159,
+      "spread_home": -3.5,
+      "total": 41.0
+     },
+     "BetOnline.ag": {
+      "ml_home": -180,
+      "ml_away": 157,
+      "spread_home": -3.5,
+      "total": 41.0
+     },
+     "LowVig.ag": {
+      "ml_home": -180,
+      "ml_away": 157,
+      "spread_home": -3.5,
+      "total": 41.0
+     },
+     "BetRivers": {
+      "ml_home": -186,
+      "ml_away": 150,
+      "spread_home": -3.5,
+      "total": 40.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -190,
+      "ml_away": 153,
+      "spread_home": -3.5,
+      "total": 41.0
+     },
+     "BetMGM": {
+      "ml_home": -190,
+      "ml_away": 155,
+      "spread_home": -3.5,
+      "total": 41.0
+     },
+     "Bovada": {
+      "ml_home": -188,
+      "ml_away": 163,
+      "spread_home": -3.5,
+      "total": 41.0
+     }
+    },
+    "spread_home": -3.5,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 41.1,
+    "divs": {
+     "poly": 0.0118
+    },
+    "max_div": 0.0118,
+    "flagged": false
+   }
+  ],
+  "unmatched": [],
+  "odds_cached": false,
+  "n_games": 15
+ },
+ "nba": {
+  "rows": [
+   {
+    "league": "NBA",
+    "away": "CLE",
+    "home": "CHA",
+    "date": "2027-01-02 18:00",
+    "date_iso": "2027-01-02T18:00Z",
+    "slug": "nba-cle-cha-20270102",
+    "venue": "Spectrum Center",
+    "status": "1/2 - 1:00 PM EST",
+    "context": "CLE 16-18 @ CHA 14-19 \u00b7 6 Q/D/Out inj: Jarrett Allen (C, Out); Craig Porter Jr. (G, Out)",
+    "injuries": [
+     "Jarrett Allen (C, Out)",
+     "Craig Porter Jr. (G, Out)",
+     "Nae'Qwan Tomlin (F, Out)",
+     "Ryan Kalkbrenner (C, Out)",
+     "Kon Knueppel (G, Out)",
+     "Coby White (G, Out)"
+    ],
+    "n_inj": 6,
+    "poly_home": 0.445,
+    "poly_url": "https://polymarket.us/sports/nba/nba-cle-cha-2027-01-02",
+    "poly_volume": 725077.870052,
+    "kalshi_home": null,
+    "books_home": 0.4609,
+    "n_books": 9,
+    "books": {
+     "FanDuel": {
+      "ml_home": 108,
+      "ml_away": -126,
+      "spread_home": 1.5,
+      "total": 217.5
+     },
+     "LowVig.ag": {
+      "ml_home": 114,
+      "ml_away": -130,
+      "spread_home": 2.0,
+      "total": 216.5
+     },
+     "BetOnline.ag": {
+      "ml_home": 112,
+      "ml_away": -132,
+      "spread_home": 2.0,
+      "total": 216.5
+     },
+     "BetRivers": {
+      "ml_home": 102,
+      "ml_away": -124,
+      "spread_home": 1.5,
+      "total": 218.5
+     },
+     "MyBookie.ag": {
+      "ml_home": 101,
+      "ml_away": -119,
+      "spread_home": 1.5,
+      "total": 216.5
+     },
+     "DraftKings": {
+      "ml_home": 108,
+      "ml_away": -128,
+      "spread_home": 1.5,
+      "total": 216.5
+     },
+     "BetMGM": {
+      "ml_home": 110,
+      "ml_away": -130,
+      "spread_home": 1.5,
+      "total": 216.5
+     },
+     "BetUS": {
+      "ml_home": 112,
+      "ml_away": -132,
+      "spread_home": 2.0,
+      "total": 216.0
+     },
+     "Bovada": {
+      "ml_home": 110,
+      "ml_away": -130,
+      "spread_home": 2.0,
+      "total": 217.0
+     }
+    },
+    "spread_home": 1.7,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 216.8,
+    "divs": {
+     "poly": -0.0159
+    },
+    "max_div": 0.0159,
+    "flagged": false
+   },
+   {
+    "league": "NBA",
+    "away": "NY",
+    "home": "DEN",
+    "date": "2027-01-02 22:00",
+    "date_iso": "2027-01-02T22:00Z",
+    "slug": "nba-ny-den-20270102",
+    "venue": "Ball Arena",
+    "status": "1/2 - 5:00 PM EST",
+    "context": "NY 17-17 @ DEN 19-13 \u00b7 6 Q/D/Out inj: Jordan Clarkson (G, Out); Miles McBride (G, Out)",
+    "injuries": [
+     "Jordan Clarkson (G, Out)",
+     "Miles McBride (G, Out)",
+     "Mohamed Diawara (F, Out)",
+     "Derrick Jones Jr. (F, Out)",
+     "Rui Hachimura (F, Out)",
+     "Spencer Jones (F, Out)"
+    ],
+    "n_inj": 6,
+    "poly_home": 0.605,
+    "poly_url": "https://polymarket.us/sports/nba/nba-nyk-den-2027-01-02",
+    "poly_volume": 101462.489062,
+    "kalshi_home": null,
+    "books_home": 0.5975,
+    "n_books": 9,
+    "books": {
+     "FanDuel": {
+      "ml_home": -172,
+      "ml_away": 144,
+      "spread_home": -4.5,
+      "total": 226.5
+     },
+     "LowVig.ag": {
+      "ml_home": -160,
+      "ml_away": 141,
+      "spread_home": -4.0,
+      "total": 226.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -160,
+      "ml_away": 140,
+      "spread_home": -4.0,
+      "total": 226.5
+     },
+     "BetRivers": {
+      "ml_home": -177,
+      "ml_away": 143,
+      "spread_home": -3.5,
+      "total": 225.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -162,
+      "ml_away": 132,
+      "spread_home": -3.5,
+      "total": 226.0
+     },
+     "DraftKings": {
+      "ml_home": -163,
+      "ml_away": 137,
+      "spread_home": -3.5,
+      "total": 225.5
+     },
+     "BetMGM": {
+      "ml_home": -165,
+      "ml_away": 140,
+      "spread_home": -3.5,
+      "total": 226.5
+     },
+     "BetUS": {
+      "ml_home": -160,
+      "ml_away": 138,
+      "spread_home": -4.0,
+      "total": 226.5
+     },
+     "Bovada": {
+      "ml_home": -160,
+      "ml_away": 135,
+      "spread_home": -3.5,
+      "total": 226.0
+     }
+    },
+    "spread_home": -3.8,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 226.2,
+    "divs": {
+     "poly": 0.0075
+    },
+    "max_div": 0.0075,
+    "flagged": false
+   },
+   {
+    "league": "NBA",
+    "away": "MIN",
+    "home": "IND",
+    "date": "2027-01-03 00:00",
+    "date_iso": "2027-01-03T00:00Z",
+    "slug": "nba-min-ind-20270103",
+    "venue": "Gainbridge Fieldhouse",
+    "status": "1/2 - 7:00 PM EST",
+    "context": "MIN 22-13 @ IND 15-19 \u00b7 9 Q/D/Out inj: Terrence Shannon Jr. (G, Out); Bones Hyland (G, Out)",
+    "injuries": [
+     "Terrence Shannon Jr. (G, Out)",
+     "Bones Hyland (G, Out)",
+     "Jaylen Clark (G, Out)",
+     "Quenton Jackson (G, Out)",
+     "Tyrese Haliburton (G, Out)",
+     "Ben Sheppard (G, Out)"
+    ],
+    "n_inj": 9,
+    "poly_home": 0.425,
+    "poly_url": "https://polymarket.us/sports/nba/nba-min-ind-2027-01-02",
+    "poly_volume": 70525.430059,
+    "kalshi_home": null,
+    "books_home": 0.4312,
+    "n_books": 9,
+    "books": {
+     "FanDuel": {
+      "ml_home": 130,
+      "ml_away": -154,
+      "spread_home": 2.5,
+      "total": 226.5
+     },
+     "LowVig.ag": {
+      "ml_home": 124,
+      "ml_away": -141,
+      "spread_home": 2.5,
+      "total": 227.5
+     },
+     "BetOnline.ag": {
+      "ml_home": 122,
+      "ml_away": -142,
+      "spread_home": 2.5,
+      "total": 227.5
+     },
+     "DraftKings": {
+      "ml_home": 120,
+      "ml_away": -142,
+      "spread_home": 2.5,
+      "total": 227.5
+     },
+     "BetMGM": {
+      "ml_home": 125,
+      "ml_away": -150,
+      "spread_home": 2.5,
+      "total": 227.5
+     },
+     "BetRivers": {
+      "ml_home": 118,
+      "ml_away": -143,
+      "spread_home": 2.5,
+      "total": 227.5
+     },
+     "MyBookie.ag": {
+      "ml_home": 122,
+      "ml_away": -150,
+      "spread_home": 3.0,
+      "total": 227.5
+     },
+     "BetUS": {
+      "ml_home": 120,
+      "ml_away": -140,
+      "spread_home": 3.0,
+      "total": 227.5
+     },
+     "Bovada": {
+      "ml_home": 125,
+      "ml_away": -145,
+      "spread_home": 3.0,
+      "total": 227.5
+     }
+    },
+    "spread_home": 2.7,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 227.4,
+    "divs": {
+     "poly": -0.0062
+    },
+    "max_div": 0.0062,
+    "flagged": false
+   },
+   {
+    "league": "NBA",
+    "away": "MIA",
+    "home": "NO",
+    "date": "2027-01-03 00:00",
+    "date_iso": "2027-01-03T00:00Z",
+    "slug": "nba-mia-no-20270103",
+    "venue": "Smoothie King Center",
+    "status": "1/2 - 7:00 PM EST",
+    "context": "MIA 20-14 @ NO 8-28",
+    "injuries": [],
+    "n_inj": 0,
+    "poly_home": 0.305,
+    "poly_url": "https://polymarket.us/sports/nba/nba-mia-nop-2027-01-02",
+    "poly_volume": 76735.942549,
+    "kalshi_home": null,
+    "books_home": 0.3171,
+    "n_books": 9,
+    "books": {
+     "FanDuel": {
+      "ml_home": 190,
+      "ml_away": -230,
+      "spread_home": 6.5,
+      "total": 231.5
+     },
+     "BetRivers": {
+      "ml_home": 215,
+      "ml_away": -275,
+      "spread_home": 6.5,
+      "total": 231.5
+     },
+     "DraftKings": {
+      "ml_home": 205,
+      "ml_away": -249,
+      "spread_home": 6.5,
+      "total": 231.5
+     },
+     "BetMGM": {
+      "ml_home": 195,
+      "ml_away": -235,
+      "spread_home": 6.5,
+      "total": 231.5
+     },
+     "MyBookie.ag": {
+      "ml_home": 202,
+      "ml_away": -255,
+      "spread_home": 6.5,
+      "total": 231.5
+     },
+     "BetOnline.ag": {
+      "ml_home": 203,
+      "ml_away": -245,
+      "spread_home": 6.5,
+      "total": 231.5
+     },
+     "LowVig.ag": {
+      "ml_home": 206,
+      "ml_away": -243,
+      "spread_home": 6.5,
+      "total": 231.5
+     },
+     "BetUS": {
+      "ml_home": 205,
+      "ml_away": -245,
+      "spread_home": 6.5,
+      "total": 231.5
+     },
+     "Bovada": {
+      "ml_home": 205,
+      "ml_away": -245,
+      "spread_home": 6.5,
+      "total": 231.5
+     }
+    },
+    "spread_home": 6.5,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 231.5,
+    "divs": {
+     "poly": -0.0121
+    },
+    "max_div": 0.0121,
+    "flagged": false
+   },
+   {
+    "league": "NBA",
+    "away": "DAL",
+    "home": "ATL",
+    "date": "2027-01-03 00:30",
+    "date_iso": "2027-01-03T00:30Z",
+    "slug": "nba-dal-atl-20270103",
+    "venue": "State Farm Arena",
+    "status": "1/2 - 7:30 PM EST",
+    "context": "DAL 21-11 @ ATL 20-13 \u00b7 12 Q/D/Out inj: Tobi Lawal (F, Out); Kyrie Irving (G, Out)",
+    "injuries": [
+     "Tobi Lawal (F, Out)",
+     "Kyrie Irving (G, Out)",
+     "Dereck Lively II (C, Out)",
+     "Corey Kispert (F, Out)",
+     "Jock Landale (C, Out)",
+     "Mouhamed Gueye (F, Out)"
+    ],
+    "n_inj": 12,
+    "poly_home": 0.645,
+    "poly_url": "https://polymarket.us/sports/nba/nba-dal-atl-2027-01-02",
+    "poly_volume": 222693.47066,
+    "kalshi_home": null,
+    "books_home": 0.6588,
+    "n_books": 9,
+    "books": {
+     "FanDuel": {
+      "ml_home": -198,
+      "ml_away": 166,
+      "spread_home": -5.5,
+      "total": 224.5
+     },
+     "DraftKings": {
+      "ml_home": -226,
+      "ml_away": 187,
+      "spread_home": -5.5,
+      "total": 224.5
+     },
+     "BetMGM": {
+      "ml_home": -210,
+      "ml_away": 175,
+      "spread_home": -5.5,
+      "total": 224.5
+     },
+     "LowVig.ag": {
+      "ml_home": -204,
+      "ml_away": 179,
+      "spread_home": -6.0,
+      "total": 224.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -205,
+      "ml_away": 177,
+      "spread_home": -6.0,
+      "total": 224.5
+     },
+     "BetRivers": {
+      "ml_home": -250,
+      "ml_away": 200,
+      "spread_home": -6.5,
+      "total": 224.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -240,
+      "ml_away": 190,
+      "spread_home": -6.5,
+      "total": 224.5
+     },
+     "Bovada": {
+      "ml_home": -210,
+      "ml_away": 175,
+      "spread_home": -6.0,
+      "total": 224.5
+     },
+     "BetUS": {
+      "ml_home": -225,
+      "ml_away": 190,
+      "total": 224.5
+     }
+    },
+    "spread_home": -5.9,
+    "n_spread_books": 8,
+    "spread_flags": [],
+    "total": 224.5,
+    "divs": {
+     "poly": -0.0138
+    },
+    "max_div": 0.0138,
+    "flagged": false
+   },
+   {
+    "league": "NBA",
+    "away": "LAL",
+    "home": "CHI",
+    "date": "2027-01-03 01:00",
+    "date_iso": "2027-01-03T01:00Z",
+    "slug": "nba-lal-chi-20270103",
+    "venue": "United Center",
+    "status": "1/2 - 8:00 PM EST",
+    "context": "LAL 26-8 @ CHI 13-20 \u00b7 2 Q/D/Out inj: Dailyn Swain (G, Out); Jalen Smith (F, Out)",
+    "injuries": [
+     "Dailyn Swain (G, Out)",
+     "Jalen Smith (F, Out)"
+    ],
+    "n_inj": 2,
+    "poly_home": 0.275,
+    "poly_url": "https://polymarket.us/sports/nba/nba-lal-chi-2027-01-02",
+    "poly_volume": 84345.900346,
+    "kalshi_home": null,
+    "books_home": 0.2823,
+    "n_books": 9,
+    "books": {
+     "FanDuel": {
+      "ml_home": 250,
+      "ml_away": -310,
+      "spread_home": 7.5,
+      "total": 230.5
+     },
+     "DraftKings": {
+      "ml_home": 241,
+      "ml_away": -296,
+      "spread_home": 7.5,
+      "total": 230.5
+     },
+     "BetMGM": {
+      "ml_home": 240,
+      "ml_away": -295,
+      "spread_home": 7.5,
+      "total": 230.5
+     },
+     "BetRivers": {
+      "ml_home": 260,
+      "ml_away": -335,
+      "spread_home": 7.5,
+      "total": 230.5
+     },
+     "LowVig.ag": {
+      "ml_home": 237,
+      "ml_away": -282,
+      "spread_home": 7.5,
+      "total": 230.5
+     },
+     "BetOnline.ag": {
+      "ml_home": 234,
+      "ml_away": -285,
+      "spread_home": 7.5,
+      "total": 230.5
+     },
+     "BetUS": {
+      "ml_home": 240,
+      "ml_away": -290,
+      "spread_home": 7.5,
+      "total": 231.0
+     },
+     "Bovada": {
+      "ml_home": 240,
+      "ml_away": -290,
+      "spread_home": 7.5,
+      "total": 231.0
+     },
+     "MyBookie.ag": {
+      "ml_home": 222,
+      "ml_away": -285,
+      "spread_home": 7.5,
+      "total": 231.5
+     }
+    },
+    "spread_home": 7.5,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 230.7,
+    "divs": {
+     "poly": -0.0073
+    },
+    "max_div": 0.0073,
+    "flagged": false
+   },
+   {
+    "league": "NBA",
+    "away": "BKN",
+    "home": "GS",
+    "date": "2027-01-03 01:30",
+    "date_iso": "2027-01-03T01:30Z",
+    "slug": "nba-bkn-gs-20270103",
+    "venue": "Chase Center",
+    "status": "1/2 - 8:30 PM EST",
+    "context": "BKN 13-21 @ GS 17-17 \u00b7 5 Q/D/Out inj: Nolan Traore (G, Out); De'Anthony Melton (G, Out)",
+    "injuries": [
+     "Nolan Traore (G, Out)",
+     "De'Anthony Melton (G, Out)",
+     "Gary Payton II (G, Out)",
+     "Brandin Podziemski (G, Out)"
+    ],
+    "n_inj": 5,
+    "poly_home": 0.715,
+    "poly_url": "https://polymarket.us/sports/nba/nba-bkn-gsw-2027-01-02",
+    "poly_volume": 79455.959288,
+    "kalshi_home": null,
+    "books_home": 0.7087,
+    "n_books": 9,
+    "books": {
+     "FanDuel": {
+      "ml_home": -260,
+      "ml_away": 215,
+      "spread_home": -7.5,
+      "total": 227.5
+     },
+     "DraftKings": {
+      "ml_home": -296,
+      "ml_away": 240,
+      "spread_home": -7.5,
+      "total": 227.5
+     },
+     "BetMGM": {
+      "ml_home": -285,
+      "ml_away": 230,
+      "spread_home": -7.5,
+      "total": 227.5
+     },
+     "BetRivers": {
+      "ml_home": -305,
+      "ml_away": 235,
+      "spread_home": -7.5,
+      "total": 226.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -285,
+      "ml_away": 234,
+      "spread_home": -7.5,
+      "total": 227.0
+     },
+     "LowVig.ag": {
+      "ml_home": -282,
+      "ml_away": 237,
+      "spread_home": -7.5,
+      "total": 227.0
+     },
+     "Bovada": {
+      "ml_home": -275,
+      "ml_away": 225,
+      "spread_home": -7.0,
+      "total": 227.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -290,
+      "ml_away": 228,
+      "spread_home": -7.5,
+      "total": 227.0
+     },
+     "BetUS": {
+      "ml_home": -265,
+      "ml_away": 223,
+      "spread_home": -7.0,
+      "total": 227.5
+     }
+    },
+    "spread_home": -7.4,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 227.2,
+    "divs": {
+     "poly": 0.0063
+    },
+    "max_div": 0.0063,
+    "flagged": false
+   },
+   {
+    "league": "NBA",
+    "away": "SAC",
+    "home": "PHX",
+    "date": "2027-01-03 02:00",
+    "date_iso": "2027-01-03T02:00Z",
+    "slug": "nba-sac-phx-20270103",
+    "venue": "Mortgage Matchup Center",
+    "status": "1/2 - 9:00 PM EST",
+    "context": "SAC 4-28 @ PHX 18-16 \u00b7 6 Q/D/Out inj: Leaky Black (F, Out); Gabe Vincent (G, Out)",
+    "injuries": [
+     "Leaky Black (F, Out)",
+     "Gabe Vincent (G, Out)",
+     "Ben Simmons (G, Out)",
+     "Koa Peat (F, Out)",
+     "Dillon Brooks (F, Out)",
+     "Mark Williams (C, Out)"
+    ],
+    "n_inj": 6,
+    "poly_home": 0.855,
+    "poly_url": "https://polymarket.us/sports/nba/nba-sac-phx-2027-01-02",
+    "poly_volume": 45815.056319,
+    "kalshi_home": null,
+    "books_home": 0.8364,
+    "n_books": 9,
+    "books": {
+     "FanDuel": {
+      "ml_home": -670,
+      "ml_away": 490,
+      "spread_home": -13.5,
+      "total": 225.5
+     },
+     "LowVig.ag": {
+      "ml_home": -650,
+      "ml_away": 493,
+      "spread_home": -13.0,
+      "total": 225.5
+     },
+     "BetOnline.ag": {
+      "ml_home": -660,
+      "ml_away": 482,
+      "spread_home": -13.0,
+      "total": 225.5
+     },
+     "DraftKings": {
+      "ml_home": -670,
+      "ml_away": 485,
+      "spread_home": -12.5,
+      "total": 225.5
+     },
+     "BetMGM": {
+      "ml_home": -650,
+      "ml_away": 500,
+      "spread_home": -12.5,
+      "total": 225.5
+     },
+     "BetRivers": {
+      "ml_home": -835,
+      "ml_away": 550,
+      "spread_home": -13.5,
+      "total": 225.5
+     },
+     "Bovada": {
+      "ml_home": -650,
+      "ml_away": 450,
+      "spread_home": -13.0,
+      "total": 225.0
+     },
+     "BetUS": {
+      "ml_home": -660,
+      "ml_away": 480,
+      "spread_home": -13.0,
+      "total": 225.5
+     },
+     "MyBookie.ag": {
+      "ml_home": -676,
+      "ml_away": 460,
+      "spread_home": -13.0,
+      "total": 225.5
+     }
+    },
+    "spread_home": -13.0,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 225.4,
+    "divs": {
+     "poly": 0.0186
+    },
+    "max_div": 0.0186,
+    "flagged": false
+   },
+   {
+    "league": "NBA",
+    "away": "BOS",
+    "home": "POR",
+    "date": "2027-01-03 03:00",
+    "date_iso": "2027-01-03T03:00Z",
+    "slug": "nba-bos-por-20270103",
+    "venue": "Moda Center",
+    "status": "1/2 - 10:00 PM EST",
+    "context": "BOS 26-8 @ POR 18-15 \u00b7 2 Q/D/Out inj: Vit Krejci (G, Out); Shaedon Sharpe (G, Out)",
+    "injuries": [
+     "Vit Krejci (G, Out)",
+     "Shaedon Sharpe (G, Out)"
+    ],
+    "n_inj": 2,
+    "poly_home": 0.495,
+    "poly_url": "https://polymarket.us/sports/nba/nba-bos-por-2027-01-02",
+    "poly_volume": 79420.523076,
+    "kalshi_home": null,
+    "books_home": 0.4896,
+    "n_books": 6,
+    "books": {
+     "DraftKings": {
+      "ml_home": -105,
+      "ml_away": -113,
+      "spread_home": 1.5,
+      "total": 223.5
+     },
+     "LowVig.ag": {
+      "spread_home": 0.0,
+      "total": 223.0
+     },
+     "FanDuel": {
+      "ml_home": -102,
+      "ml_away": -116,
+      "spread_home": 1.5,
+      "total": 222.5
+     },
+     "BetOnline.ag": {
+      "spread_home": 0.0,
+      "total": 223.0
+     },
+     "MyBookie.ag": {
+      "ml_home": -106,
+      "ml_away": -115,
+      "spread_home": 1.0,
+      "total": 223.0
+     },
+     "BetRivers": {
+      "ml_home": 102,
+      "ml_away": -122,
+      "spread_home": 1.5,
+      "total": 222.5
+     },
+     "BetMGM": {
+      "ml_home": -108,
+      "ml_away": -110,
+      "spread_home": 1.5,
+      "total": 222.5
+     },
+     "Bovada": {
+      "ml_home": -110,
+      "ml_away": -110,
+      "spread_home": 1.0,
+      "total": 223.5
+     },
+     "BetUS": {
+      "spread_home": 0.0,
+      "total": 223.0
+     }
+    },
+    "spread_home": 0.9,
+    "n_spread_books": 9,
+    "spread_flags": [],
+    "total": 222.9,
+    "divs": {
+     "poly": 0.0054
+    },
+    "max_div": 0.0054,
+    "flagged": false
+   }
+  ],
+  "unmatched": [
+   {
+    "game": "UTAH @ OKC",
+    "reason": "team not in table"
+   }
+  ],
+  "odds_cached": false,
+  "n_games": 10
+ },
+ "mlb": {
+  "rows": [],
+  "unmatched": [
+   {
+    "game": "TOR @ PIT",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "PHI @ DET",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "ATL @ BAL",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "NYY @ TOR",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "MIA @ NYM",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "STL @ MIA",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "TEX @ KC",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "CLE @ CIN",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "CHC @ ATH",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "ARI @ SF",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "CHW @ LAD",
+    "reason": "team not in table"
+   },
+   {
+    "game": "COL @ ARI",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "SD @ SEA",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "LAA @ MIL",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "WSH @ HOU",
+    "reason": "no market data from any source"
+   },
+   {
+    "game": "TB @ MIN",
+    "reason": "no market data from any source"
+   }
+  ],
+  "odds_cached": false,
+  "n_games": 16
+ }
+}
